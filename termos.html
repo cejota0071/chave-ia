@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Termos de Uso — Gasta Fácil</title>
+  <meta name="description" content="Termos de Uso do Gasta Fácil (CHAVES I.A): escopo do serviço, uso aceitável, anúncios, IP e responsabilidades." />
+  <meta name="theme-color" content="#0ea5a4" />
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" />
+  <style>
+    :root{
+      --ink:#0b1324; --muted:#475569; --bg:#f6faf8; --card:#ffffff; --line:#e2e8f0;
+      --brand:#0ea5a4; --brand-2:#10b981; --accent:#ef4444; --warn:#ca8a04; --ok:#10b981; --info:#0ea5a4;
+    }
+    html[data-theme="dark"]{
+      --ink:#e5e7eb; --muted:#9aa4b2; --bg:#0b1324; --card:#0f1a33; --line:#1f2b44;
+      --brand:#0ea5a4; --brand-2:#10b981; --accent:#ef4444; --warn:#f59e0b; --ok:#10b981; --info:#22d3ee;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial;background:var(--bg);color:var(--ink)}
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+
+    header{position:sticky;top:0;background:var(--card);border-bottom:1px solid var(--line);z-index:20}
+    .nav{display:flex;justify-content:space-between;align-items:center;height:64px}
+    .brand{display:flex;gap:10px;align-items:center}
+    .logo{width:36px;height:36px;border-radius:10px;border:2px solid var(--brand-2);display:grid;place-items:center}
+    .badge{font-size:12px;color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-2));padding:2px 8px;border-radius:999px;border:1px solid rgba(255,255,255,.25)}
+    .switch{display:flex;align-items:center;gap:8px}
+    .switch input{appearance:none;width:44px;height:24px;border-radius:999px;background:#cbd5e1;position:relative;border:1px solid var(--line);cursor:pointer}
+    .switch input:checked{background:#065f46}
+    .switch input::after{content:'';position:absolute;top:2px;left:2px;width:18px;height:18px;border-radius:50%;background:#fff;transition:.2s}
+    .switch input:checked::after{transform:translateX(20px)}
+
+    /* layout */
+    main{padding:18px 0}
+    .grid{display:grid;grid-template-columns:260px 1fr;gap:16px}
+    @media(max-width:940px){.grid{grid-template-columns:1fr}}
+
+    /* toc */
+    .toc{position:sticky;top:84px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;height:max-content}
+    .toc h3{margin:0 0 8px 0;font-size:14px;color:var(--muted)}
+    .toc a{display:block;padding:8px 10px;border-radius:8px;color:var(--muted);font-weight:600}
+    .toc a.active,.toc a:hover{background:rgba(2,6,23,.05);color:var(--ink)}
+
+    /* content */
+    .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+    h1{font-size:28px;margin:4px 0 6px}
+    .meta{display:flex;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:13px}
+    section{scroll-margin-top:90px;margin-top:12px}
+    h2{font-size:18px;margin:0 0 8px}
+    p,li{color:var(--muted);line-height:1.65}
+
+    .callout{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-left:4px solid var(--info);background:rgba(14,165,164,.08);padding:10px;border-radius:10px}
+    .callout.warn{border-left-color:var(--warn);background:rgba(202,138,4,.08)}
+    .callout.accent{border-left-color:var(--accent);background:rgba(239,68,68,.08)}
+
+    .pill{display:inline-flex;align-items:center;gap:6px;padding:4px 8px;border-radius:999px;border:1px solid var(--line);font-size:12px}
+    .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:10px 0}
+    .kpi{border:1px dashed var(--line);border-radius:12px;padding:12px}
+    .kpi strong{font-size:18px}
+    footer{border-top:1px solid var(--line);margin-top:28px}
+    .foot{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:18px 0;color:var(--muted);font-size:13px}
+
+    .toplink{position:fixed;right:16px;bottom:16px;background:var(--brand);color:#fff;border-radius:999px;padding:10px 12px;font-weight:700;border:1px solid rgba(255,255,255,.2);display:none}
+    .toplink.show{display:inline-flex}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">💸</div>
+      <div>
+        <div style="display:flex;align-items:center;gap:8px">
+          <strong>Gasta Fácil</strong>
+          <span class="badge">CHAVES I.A</span>
+        </div>
+        <div class="pill">Termos de Uso</div>
+      </div>
+    </div>
+    <label class="switch" title="Tema claro/escuro">
+      <span style="font-size:12px;color:var(--muted)">Tema</span>
+      <input id="themeToggle" type="checkbox" />
+    </label>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="grid">
+    <!-- Índice -->
+    <aside class="toc" id="toc">
+      <h3>Conteúdo</h3>
+      <a href="#escopo">1. Escopo do serviço</a>
+      <a href="#contas">2. Contas & idade</a>
+      <a href="#conduta">3. Conduta e uso aceitável</a>
+      <a href="#privacidade">4. Privacidade</a>
+      <a href="#anuncios">5. Anúncios e parcerias</a>
+      <a href="#financeiro">6. Sem consultoria financeira</a>
+      <a href="#ip">7. Propriedade intelectual</a>
+      <a href="#respons">8. Limitação de responsabilidade</a>
+      <a href="#mudancas">9. Alterações</a>
+      <a href="#contato">10. Contato</a>
+    </aside>
+
+    <!-- Conteúdo -->
+    <article class="card">
+      <h1>Termos de Uso</h1>
+      <div class="meta">
+        <span>Última atualização: <strong>13/10/2025</strong></span>
+        <span>Produto: <strong>Gasta Fácil — CHAVES I.A™</strong></span>
+      </div>
+
+      <div class="callout" style="margin-top:12px">
+        <div>ℹ️</div>
+        <div>Ao usar nossos sites e apps você concorda com estes Termos. Se não concordar, não utilize o serviço.</div>
+      </div>
+
+      <section id="escopo">
+        <h2>1) Escopo do serviço</h2>
+        <p>O Gasta Fácil é uma ferramenta de organização financeira pessoal: registro de gastos, metas de reserva, gastos fixos, e visualizações. Serviço fornecido “como está”, com atualizações contínuas para melhoria.</p>
+        <div class="kpis">
+          <div class="kpi"><div class="muted">Disponibilidade</div><strong>Best effort</strong></div>
+          <div class="kpi"><div class="muted">Canais</div><strong>Web / Mobile web</strong></div>
+          <div class="kpi"><div class="muted">Suporte</div><strong>contato@gastafacil.com</strong></div>
+        </div>
+      </section>
+
+      <section id="contas">
+        <h2>2) Contas & idade</h2>
+        <p>Alguns recursos pedem e-mail/WhatsApp para contato. O uso é destinado a maiores de 16 anos; menores devem usar com supervisão.</p>
+      </section>
+
+      <section id="conduta">
+        <h2>3) Conduta e uso aceitável</h2>
+        <ul>
+          <li>Você é responsável pelos dados que inserir.</li>
+          <li>É proibido tentar invadir, burlar ou degradar o serviço.</li>
+          <li>Reservamo-nos o direito de limitar ou encerrar uso abusivo.</li>
+        </ul>
+        <div class="callout warn"><div>⚠️</div><div>Abusos técnicos, automações agressivas e spam podem resultar em bloqueio preventivo.</div></div>
+      </section>
+
+      <section id="privacidade">
+        <h2>4) Privacidade</h2>
+        <p>Tratamos dados conforme a <a href="/privacidade.html">Política de Privacidade</a>. Em resumo: os dados financeiros digitados ficam no seu dispositivo (localStorage). Leads enviados via site são encaminhados ao e-mail operacional.</p>
+      </section>
+
+      <section id="anuncios">
+        <h2>5) Anúncios e parcerias</h2>
+        <p>Monetizamos com anúncios automáticos e vitrine local curada pela equipe. Anunciantes são responsáveis por suas ofertas. Não garantimos resultados comerciais.</p>
+      </section>
+
+      <section id="financeiro">
+        <h2>6) Sem consultoria financeira</h2>
+        <p>Não prestamos consultoria financeira, jurídica, contábil ou fiscal. Use a ferramenta como apoio de organização. Decisões são suas.</p>
+      </section>
+
+      <section id="ip">
+        <h2>7) Propriedade intelectual</h2>
+        <p>Marca, layout, código e conteúdos pertencem à CHAVES I.A™. Nenhuma licença é concedida além do uso normal do serviço.</p>
+      </section>
+
+      <section id="respons">
+        <h2>8) Limitação de responsabilidade</h2>
+        <p>Na máxima extensão legal, não nos responsabilizamos por lucros cessantes, perda de dados ou danos indiretos decorrentes do uso ou indisponibilidade.</p>
+        <div class="callout accent"><div>⛔</div><div>O serviço é um apoio operacional. Não substitui aconselhamento profissional.</div></div>
+      </section>
+
+      <section id="mudancas">
+        <h2>9) Alterações</h2>
+        <p>Podemos atualizar estes Termos por razões técnicas, legais e operacionais. Mudanças relevantes serão destacadas nesta página.</p>
+      </section>
+
+      <section id="contato">
+        <h2>10) Contato</h2>
+        <p>Dúvidas: <a href="mailto:contato@gastafacil.com">contato@gastafacil.com</a></p>
+      </section>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>Gasta Fácil • um produto <strong>CHAVES I.A</strong></div>
+    <div style="display:flex;gap:14px;flex-wrap:wrap">
+      <a href="/privacidade.html">Privacidade</a>
+      <a href="/">Início</a>
+    </div>
+  </div>
+</footer>
+
+<a href="#top" class="toplink" id="toplink">↑ Topo</a>
+
+<script>
+  // tema
+  const key='GF_THEME', apply=t=>{document.documentElement.setAttribute('data-theme',t);localStorage.setItem(key,t)};
+  const saved=localStorage.getItem(key)||'light'; apply(saved);
+  const t=document.getElementById('themeToggle'); if(t){t.checked=(saved==='dark'); t.addEventListener('change',e=>apply(e.target.checked?'dark':'light'));}
+
+  // rolagem suave + scrollspy simples
+  document.querySelectorAll('.toc a, a[href^="#"]').forEach(a=>{
+    a.addEventListener('click',e=>{
+      const id=a.getAttribute('href'); if(id && id.startsWith('#') && id.length>1){
+        e.preventDefault(); document.querySelector(id)?.scrollIntoView({behavior:'smooth',block:'start'});
+      }
+    })
+  });
+
+  const tocLinks=[...document.querySelectorAll('.toc a')];
+  const sections=tocLinks.map(l=>document.querySelector(l.getAttribute('href'))).filter(Boolean);
+  const spy=()=>{ const y=window.scrollY+120; let active=null;
+    sections.forEach(s=>{ if(s.offsetTop<=y) active=s.id; });
+    tocLinks.forEach(l=>l.classList.toggle('active', l.getAttribute('href')==='#'+active));
+  };
+  window.addEventListener('scroll',()=>{spy(); document.getElementById('toplink').classList.toggle('show', window.scrollY>300);});
+  spy();
+</script>
+</body>
+</html>

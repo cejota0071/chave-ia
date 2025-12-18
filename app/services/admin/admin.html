@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Painel Irene v1.0 — Admin Gasta Fácil</title>
+  <meta name="description" content="Administração do Gasta Fácil: anúncios, leads, simulador e configurações." />
+  <meta name="theme-color" content="#0ea5a4" />
+  <style>
+    :root{
+      --ink:#0b1324; --muted:#475569; --bg:#f6faf8; --card:#ffffff; --line:#e2e8f0;
+      --brand:#0ea5a4; --brand-2:#10b981; --accent:#ef4444; --warn:#ca8a04; --ok:#10b981;
+      --gold:#f59e0b;
+    }
+    html[data-theme="dark"]{
+      --ink:#e5e7eb; --muted:#9aa4b2; --bg:#0b1324; --card:#0f1a33; --line:#1f2b44;
+      --brand:#0ea5a4; --brand-2:#10b981; --accent:#ef4444; --warn:#f59e0b; --ok:#10b981;
+      --gold:#fbbf24;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial;background:var(--bg);color:var(--ink)}
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+    header{position:sticky;top:0;background:var(--card);border-bottom:1px solid var(--line);z-index:30}
+    .nav{display:flex;justify-content:space-between;align-items:center;height:64px}
+    .brand{display:flex;gap:10px;align-items:center}
+    .logo{width:36px;height:36px;border-radius:10px;border:2px solid var(--brand-2);display:grid;place-items:center}
+    .switch{display:flex;align-items:center;gap:8px}
+    .switch input{appearance:none;width:44px;height:24px;border-radius:999px;background:#cbd5e1;position:relative;border:1px solid var(--line);cursor:pointer}
+    .switch input:checked{background:#065f46}
+    .switch input::after{content:'';position:absolute;top:2px;left:2px;width:18px;height:18px;border-radius:50%;background:#fff;transition:.2s}
+    .switch input:checked::after{transform:translateX(20px)}
+
+    .layout{display:grid;grid-template-columns:240px 1fr;gap:16px;margin:16px 0}
+    @media(max-width:900px){.layout{grid-template-columns:1fr}}
+    .side{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;height:max-content;position:sticky;top:80px}
+    .menu a{display:flex;align-items:center;gap:10px;padding:10px;border-radius:10px;font-weight:600;color:var(--muted)}
+    .menu a.active,.menu a:hover{background:rgba(2,6,23,.05);color:var(--ink)}
+
+    .main{display:grid;gap:14px}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+    .title{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+    .title h2{margin:0;font-size:18px}
+
+    .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    @media(max-width:800px){.grid3,.grid2{grid-template-columns:1fr}}
+
+    .kpi{border:1px dashed var(--line);border-radius:12px;padding:14px}
+    .kpi strong{font-size:22px}
+
+    .toolbar{display:flex;gap:8px;flex-wrap:wrap}
+    .cta{display:inline-flex;align-items:center;gap:8px;border-radius:12px;padding:10px 12px;border:1px solid var(--brand);background:var(--brand);color:#fff;font-weight:700;cursor:pointer}
+    .ghost{border:1px solid var(--line);background:transparent;color:var(--ink)}
+    .chip{display:inline-flex;align-items:center;gap:6px;font-size:12px;padding:4px 8px;border-radius:999px;border:1px solid var(--line)}
+
+    table{width:100%;border-collapse:separate;border-spacing:0 8px}
+    th,td{text-align:left;padding:10px}
+    thead th{font-size:12px;color:var(--muted)}
+    tbody tr{background:var(--card);border:1px solid var(--line)}
+    tbody tr td:first-child{border-top-left-radius:10px;border-bottom-left-radius:10px}
+    tbody tr td:last-child{border-top-right-radius:10px;border-bottom-right-radius:10px}
+
+    .modal-back{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.45);z-index:60}
+    .modal{max-width:720px;width:92%;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+    .modal .head{padding:14px 16px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+
+    /* Login */
+    .login-wrap{min-height:100vh;display:grid;place-items:center;padding:20px}
+    .login{max-width:420px;width:100%;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+    .input{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:transparent;color:var(--ink)}
+    label{font-size:12px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">
+        <div class="logo">💸</div>
+        <div>
+          <div style="display:flex;align-items:center;gap:8px">
+            <strong>Gasta Fácil • Admin</strong>
+            <span class="chip" style="background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent">Painel Irene</span>
+          </div>
+          <div style="font-size:12px;color:var(--muted)">Gerencie anúncios, leads e receita</div>
+        </div>
+      </div>
+      <div style="display:flex;align-items:center;gap:10px">
+        <label class="switch" title="Tema claro/escuro">
+          <span style="font-size:12px;color:var(--muted)">Tema</span>
+          <input id="themeToggle" type="checkbox" />
+        </label>
+        <a href="#" id="logout" class="chip">Sair</a>
+      </div>
+    </div>
+  </header>
+
+  <div id="screen-login" class="login-wrap">
+    <div class="login">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px">
+        <div class="logo">💸</div>
+        <div>
+          <strong>Painel Irene</strong>
+          <div style="font-size:12px;color:var(--muted)">Acesso restrito</div>
+        </div>
+      </div>
+      <div style="display:grid;gap:10px">
+        <div>
+          <label>E-mail</label>
+          <input id="inpEmail" class="input" type="email" placeholder="irene@gastafacil.online" />
+        </div>
+        <div>
+          <label>Senha</label>
+          <input id="inpPass" class="input" type="password" placeholder="••••••••" />
+        </div>
+        <button id="btnLogin" class="cta">Entrar</button>
+        <div id="loginMsg" style="color:var(--accent);font-size:12px;display:none">Credenciais inválidas</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="screen-app" style="display:none">
+    <div class="wrap layout">
+      <aside class="side">
+        <nav class="menu" id="menu">
+          <a href="#dashboard" class="active">📊 Dashboard</a>
+          <a href="#anuncios">🪧 Anúncios</a>
+          <a href="#leads">🗂️ Leads</a>
+          <a href="#simulador">🧮 Simulador</a>
+          <a href="#config">⚙️ Configurações</a>
+        </nav>
+      </aside>
+
+      <main class="main">
+        <!-- DASHBOARD -->
+        <section id="dashboard" class="card">
+          <div class="title"><h2>Resumo</h2><span class="chip">v1.0</span></div>
+          <div class="grid3">
+            <div class="kpi"><div class="muted">Receita do mês</div><strong id="kpiReceita">R$ 0,00</strong></div>
+            <div class="kpi"><div class="muted">Anunciantes ativos</div><strong id="kpiAtivos">0</strong></div>
+            <div class="kpi"><div class="muted">Leads novos</div><strong id="kpiLeads">0</strong></div>
+          </div>
+        </section>
+
+        <!-- ANÚNCIOS -->
+        <section id="anuncios" class="card" style="display:none">
+          <div class="title"><h2>Anúncios</h2>
+            <div class="toolbar">
+              <button class="cta" id="btnNovoAnuncio">+ Novo anúncio</button>
+              <button class="cta ghost" id="btnExportAds">Exportar JSON</button>
+            </div>
+          </div>
+          <div style="overflow:auto">
+            <table>
+              <thead>
+                <tr>
+                  <th>Título</th><th>Link</th><th>Início</th><th>Fim</th><th>Valor</th><th>Status</th><th>Ações</th>
+                </tr>
+              </thead>
+              <tbody id="tblAds"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- LEADS -->
+        <section id="leads" class="card" style="display:none">
+          <div class="title"><h2>Leads</h2>
+            <div class="toolbar">
+              <button class="cta ghost" id="btnExportLeads">Exportar CSV</button>
+            </div>
+          </div>
+          <div style="overflow:auto">
+            <table>
+              <thead>
+                <tr>
+                  <th>Data</th><th>Nome</th><th>Telefone</th><th>Cidade</th><th>Negócio</th><th>Status</th><th>Ações</th>
+                </tr>
+              </thead>
+              <tbody id="tblLeads"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- SIMULADOR -->
+        <section id="simulador" class="card" style="display:none">
+          <div class="title"><h2>Simulador (6 meses)</h2></div>
+          <div class="grid2">
+            <div class="card" style="border-style:dashed">
+              <div class="grid2">
+                <div>
+                  <label>Acessos/mês</label>
+                  <input id="inAcc" class="input" type="number" value="5000" />
+                </div>
+                <div>
+                  <label>CTR anúncios locais (%)</label>
+                  <input id="inCtr" class="input" type="number" value="1.2" step="0.1" />
+                </div>
+                <div>
+                  <label>Anúncios locais ativos</label>
+                  <input id="inAds" class="input" type="number" value="3" />
+                </div>
+                <div>
+                  <label>Valor médio por anúncio (R$)</label>
+                  <input id="inVal" class="input" type="number" value="300" />
+                </div>
+                <div>
+                  <label>RPM AdSense (R$ por 1000 views)</label>
+                  <input id="inRpm" class="input" type="number" value="25" />
+                </div>
+                <div>
+                  <label>Crescimento mensal (%)</label>
+                  <input id="inGrowth" class="input" type="number" value="20" />
+                </div>
+              </div>
+              <div class="toolbar" style="margin-top:10px">
+                <button class="cta" id="btnProj">Projetar</button>
+                <span id="sumProj" class="chip">—</span>
+              </div>
+            </div>
+            <div class="card" style="border-style:dashed">
+              <div class="title"><h2 style="font-size:16px">Resultado</h2><span class="muted">Tabela 6 meses</span></div>
+              <div style="overflow:auto">
+                <table>
+                  <thead><tr><th>Mês</th><th>Receita Local (R$)</th><th>AdSense (R$)</th><th>Total (R$)</th></tr></thead>
+                  <tbody id="tblProj"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- CONFIG -->
+        <section id="config" class="card" style="display:none">
+          <div class="title"><h2>Configurações</h2></div>
+          <div class="grid2">
+            <div class="card" style="border-style:dashed">
+              <strong>Banner público</strong>
+              <p class="muted">Altere texto e imagem do herobanner da página pública.</p>
+              <label>Título</label>
+              <input id="cfgTitle" class="input" placeholder="O controle do seu dinheiro em primeiro plano." />
+              <label style="margin-top:8px;display:block">Subtítulo</label>
+              <input id="cfgSub" class="input" placeholder="Registre, visualize, planeje." />
+              <div class="toolbar" style="margin-top:10px"><button class="cta" id="btnSaveCfg">Salvar</button></div>
+            </div>
+            <div class="card" style="border-style:dashed">
+              <strong>Slots de anúncios</strong>
+              <p class="muted">Defina quantidade máxima simultânea.</p>
+              <input id="cfgSlots" class="input" type="number" min="1" value="6" />
+              <div class="toolbar" style="margin-top:10px"><button class="cta ghost" id="btnApplySlots">Aplicar</button></div>
+            </div>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- MODAL NOVO ANÚNCIO -->
+  <div id="mNew" class="modal-back">
+    <div class="modal">
+      <div class="head"><strong>Novo anúncio</strong><button class="cta ghost" id="xNew">Fechar</button></div>
+      <div style="padding:14px;display:grid;gap:10px">
+        <div class="grid2">
+          <div><label>Título</label><input id="adTitle" class="input" /></div>
+          <div><label>Link</label><input id="adLink" class="input" placeholder="https://" /></div>
+          <div><label>Início</label><input id="adIni" class="input" type="date" /></div>
+          <div><label>Fim</label><input id="adEnd" class="input" type="date" /></div>
+          <div><label>Valor (R$)</label><input id="adVal" class="input" type="number" /></div>
+          <div><label>Status</label><select id="adStatus" class="input"><option>ativo</option><option>agendado</option><option>finalizado</option></select></div>
+        </div>
+        <div class="toolbar"><button class="cta" id="saveAd">Salvar anúncio</button></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL EDITAR LEAD STATUS -->
+  <div id="mLead" class="modal-back">
+    <div class="modal">
+      <div class="head"><strong>Atualizar lead</strong><button class="cta ghost" id="xLead">Fechar</button></div>
+      <div style="padding:14px;display:grid;gap:10px">
+        <div><label>Status</label><select id="leadStatus" class="input"><option>novo</option><option>em negociação</option><option>fechado</option><option>descartado</option></select></div>
+        <div class="toolbar"><button class="cta" id="applyLead">Aplicar</button></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // === THEME ===
+    const keyTheme='GF_THEME';
+    const applyTheme = t => { document.documentElement.setAttribute('data-theme', t); localStorage.setItem(keyTheme, t); };
+    const savedTheme = localStorage.getItem(keyTheme) || 'light';
+    applyTheme(savedTheme);
+    const toggle = document.getElementById('themeToggle');
+    if(toggle){ toggle.checked=(savedTheme==='dark'); toggle.addEventListener('change', e => applyTheme(e.target.checked?'dark':'light')); }
+
+    // === LOGIN MOCK ===
+    const LOGIN_KEY='GF_ADMIN_AUTH';
+    const screenLogin=document.getElementById('screen-login');
+    const screenApp=document.getElementById('screen-app');
+    const btnLogin=document.getElementById('btnLogin');
+    const loginMsg=document.getElementById('loginMsg');
+    const logout=document.getElementById('logout');
+    function checkAuth(){ if(localStorage.getItem(LOGIN_KEY)==='ok'){ screenLogin.style.display='none'; screenApp.style.display='block'; } }
+    checkAuth();
+    btnLogin?.addEventListener('click',()=>{
+      const email=document.getElementById('inpEmail').value.trim();
+      const pass=document.getElementById('inpPass').value.trim();
+      if(email && pass){ localStorage.setItem(LOGIN_KEY,'ok'); checkAuth(); }
+      else { loginMsg.style.display='block'; }
+    });
+    logout?.addEventListener('click',e=>{ e.preventDefault(); localStorage.removeItem(LOGIN_KEY); location.reload(); });
+
+    // === ROUTER LATERAL ===
+    const menu=document.getElementById('menu');
+    const sections=['dashboard','anuncios','leads','simulador','config'];
+    menu?.addEventListener('click',e=>{
+      if(e.target.tagName==='A'){
+        e.preventDefault();
+        menu.querySelectorAll('a').forEach(a=>a.classList.remove('active'));
+        e.target.classList.add('active');
+        const id=e.target.getAttribute('href').slice(1);
+        sections.forEach(s=>{ document.getElementById(s).style.display = (s===id)?'block':'none'; });
+      }
+    });
+
+    // === DADOS MOCK ===
+    const adsKey='GF_ADS';
+    const leadsKey='GF_LEADS';
+    let ads = JSON.parse(localStorage.getItem(adsKey)||'[]');
+    let leads = JSON.parse(localStorage.getItem(leadsKey)||'[]');
+    if(leads.length===0){
+      leads=[
+        {dt:stamp(), nome:'João Silva', fone:'34 9 9999-1111', cidade:'Uberlândia', negocio:'Restaurante', status:'novo'},
+        {dt:stamp(), nome:'Maria Lima', fone:'34 9 8888-2222', cidade:'Uberaba', negocio:'Loja de roupas', status:'em negociação'}
+      ];
+      localStorage.setItem(leadsKey,JSON.stringify(leads));
+    }
+
+    // === KPI ===
+    function calcKPIs(){
+      const receita = ads.filter(a=>a.status==='ativo').reduce((s,a)=>s+Number(a.valor||0),0);
+      document.getElementById('kpiReceita').textContent = brl(receita);
+      document.getElementById('kpiAtivos').textContent = ads.filter(a=>a.status==='ativo').length;
+      document.getElementById('kpiLeads').textContent = leads.filter(l=>l.status==='novo').length;
+    }
+
+    // === TABELA ANÚNCIOS ===
+    const tblAds=document.getElementById('tblAds');
+    function renderAds(){
+      tblAds.innerHTML='';
+      ads.forEach((a,i)=>{
+        const tr=document.createElement('tr');
+        tr.innerHTML=`
+          <td>${esc(a.titulo)}</td>
+          <td><a href="${esc(a.link)}" target="_blank">${esc(a.link)}</a></td>
+          <td>${esc(a.ini)}</td>
+          <td>${esc(a.fim)}</td>
+          <td>${brl(a.valor)}</td>
+          <td><span class="chip">${esc(a.status)}</span></td>
+          <td>
+            <button class="chip" onclick="editAd(${i})">Editar</button>
+            <button class="chip" onclick="delAd(${i})">Excluir</button>
+          </td>`;
+        tblAds.appendChild(tr);
+      });
+      calcKPIs();
+      saveAds();
+    }
+    function saveAds(){ localStorage.setItem(adsKey,JSON.stringify(ads)); }
+    function editAd(i){ openNew(); const a=ads[i];
+      document.getElementById('adTitle').value=a.titulo||'';
+      document.getElementById('adLink').value=a.link||'';
+      document.getElementById('adIni').value=a.ini||'';
+      document.getElementById('adEnd').value=a.fim||'';
+      document.getElementById('adVal').value=a.valor||'';
+      document.getElementById('adStatus').value=a.status||'ativo';
+      document.getElementById('saveAd').onclick=()=>{
+        ads[i]=collectAd(); renderAds(); closeNew();
+      };
+    }
+    function delAd(i){ if(confirm('Excluir este anúncio?')){ ads.splice(i,1); renderAds(); } }
+
+    // Modal Novo Anúncio
+    const mNew=document.getElementById('mNew');
+    const btnNovo=document.getElementById('btnNovoAnuncio');
+    const xNew=document.getElementById('xNew');
+    const saveBtn=document.getElementById('saveAd');
+    function openNew(){ mNew.style.display='flex'; }
+    function closeNew(){ mNew.style.display='none'; }
+    btnNovo?.addEventListener('click',()=>{ openNew(); saveBtn.onclick=()=>{ ads.push(collectAd()); renderAds(); closeNew(); }; });
+    xNew?.addEventListener('click',closeNew);
+    mNew.addEventListener('click',e=>{ if(e.target===mNew) closeNew(); });
+    function collectAd(){
+      return {
+        titulo: val('adTitle'), link: val('adLink'), ini: val('adIni'), fim: val('adEnd'), valor: num('adVal'), status: val('adStatus')
+      }
+    }
+
+    // Exportar
+    document.getElementById('btnExportAds')?.addEventListener('click',()=>download('anuncios.json', JSON.stringify(ads,null,2)));
+
+    // === TABELA LEADS ===
+    const tblLeads=document.getElementById('tblLeads');
+    const mLead=document.getElementById('mLead');
+    const xLead=document.getElementById('xLead');
+    const leadStatus=document.getElementById('leadStatus');
+    let leadIndex=-1;
+    function renderLeads(){
+      tblLeads.innerHTML='';
+      leads.forEach((l,i)=>{
+        const tr=document.createElement('tr');
+        tr.innerHTML=`
+          <td>${esc(l.dt)}</td>
+          <td>${esc(l.nome)}</td>
+          <td><a href="https://wa.me/55${esc(l.fone.replace(/\D/g,''))}" target="_blank">${esc(l.fone)}</a></td>
+          <td>${esc(l.cidade)}</td>
+          <td>${esc(l.negocio)}</td>
+          <td><span class="chip">${esc(l.status)}</span></td>
+          <td>
+            <button class="chip" onclick="editLead(${i})">Status</button>
+            <button class="chip" onclick="delLead(${i})">Excluir</button>
+          </td>`;
+        tblLeads.appendChild(tr);
+      });
+      saveLeads();
+      calcKPIs();
+    }
+    function saveLeads(){ localStorage.setItem(leadsKey,JSON.stringify(leads)); }
+    function editLead(i){ leadIndex=i; mLead.style.display='flex'; leadStatus.value=leads[i].status; }
+    function delLead(i){ if(confirm('Excluir este lead?')){ leads.splice(i,1); renderLeads(); } }
+    document.getElementById('applyLead')?.addEventListener('click',()=>{ if(leadIndex>-1){ leads[leadIndex].status=leadStatus.value; renderLeads(); mLead.style.display='none'; } });
+    xLead?.addEventListener('click',()=>mLead.style.display='none');
+    mLead.addEventListener('click',e=>{ if(e.target===mLead) mLead.style.display='none'; });
+
+    // === SIMULADOR ===
+    const tblProj=document.getElementById('tblProj');
+    document.getElementById('btnProj')?.addEventListener('click',()=>{
+      const acc=num('inAcc');
+      const ctr=num('inCtr')/100; // porcentagem
+      const nads=num('inAds');
+      const val=num('inVal');
+      const rpm=num('inRpm');
+      const growth=num('inGrowth')/100;
+      let total=0; tblProj.innerHTML='';
+      for(let m=1;m<=6;m++){
+        const accM = Math.round(acc * Math.pow(1+growth, m-1));
+        const adsense = (accM/1000) * rpm;
+        const local = nads * val; // simples para v1.0
+        const soma = adsense + local; total += soma;
+        const tr=document.createElement('tr');
+        tr.innerHTML=`<td>M${m}</td><td>${brl(local)}</td><td>${brl(adsense)}</td><td><strong>${brl(soma)}</strong></td>`;
+        tblProj.appendChild(tr);
+      }
+      document.getElementById('sumProj').textContent = 'Total 6m: '+brl(total);
+    });
+
+    // === CONFIG MOCK ===
+    document.getElementById('btnSaveCfg')?.addEventListener('click',()=>{
+      alert('Configurações salvas localmente. Integração com página pública virá na v1.1 do painel.');
+    });
+    document.getElementById('btnApplySlots')?.addEventListener('click',()=>{
+      alert('Slots aplicados: '+val('cfgSlots')+'. (Efeito visual nos próximos deploys)');
+    });
+
+    // === HELPERS ===
+    function val(id){ return document.getElementById(id).value; }
+    function num(id){ return Number(val(id)||0); }
+    function brl(n){ return n.toLocaleString('pt-BR',{style:'currency',currency:'BRL'}); }
+    function esc(s){ return String(s||'').replace(/[&<>"']/g,(m)=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[m])); }
+    function download(filename, text){ const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([text],{type:'application/json'})); a.download=filename; a.click(); }
+    function stamp(){ const d=new Date(); return d.toLocaleDateString('pt-BR')+' '+d.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'}); }
+
+    // Inicializa tabelas se houver dados
+    renderAds();
+    renderLeads();
+  </script>
+</body>
+</html>

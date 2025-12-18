@@ -1,0 +1,1001 @@
+text,amount,date_iso,category
+lazer,-414.02,2024-02-12,Lazer
+calca,-2315.82,2024-04-25,Roupas
+escola,-2193.27,2024-11-06,Educacao
+prime video,-2998.92,2024-05-29,Assinaturas
+pix enviado,-2691.01,2024-01-16,Transferencia
+gasolina,-2252.84,2024-11-13,Transporte
+assinatura app,-2512.18,2024-03-08,Assinaturas
+passagem,-37.32,2024-09-03,Transporte
+spotify,-2445.63,2024-07-01,Assinaturas
+farmacia,-2342.29,2024-06-23,Saude
+google play,-869.29,2024-11-27,Apps
+remedio,-126.3,2024-11-21,Saude
+bar,-1379.81,2024-06-12,Lazer
+pneu,-1838.64,2025-01-31,Veiculo
+ifood,-2135.89,2024-09-27,Delivery
+parque,-2431.54,2024-09-08,Lazer
+oficina,-1353.05,2024-04-07,Veiculo
+ifood,-410.41,2024-10-06,Delivery
+metro,-1505.07,2024-08-21,Transporte
+gasolina,-663.0,2025-01-12,Transporte
+almoço,-858.19,2024-01-01,Alimentacao
+google play,-1065.48,2024-07-24,Apps
+metro,-881.29,2024-06-20,Transporte
+condominio,-1472.02,2024-04-15,Moradia
+delivery comida,-2107.92,2024-03-17,Delivery
+show,-2444.97,2024-08-08,Lazer
+google play,-199.55,2024-12-01,Apps
+cinema,-2053.1,2024-05-10,Lazer
+pix recebido,2246.07,2024-01-07,Receita
+ifood,-2938.54,2024-08-27,Delivery
+feira,-2227.03,2024-03-30,Mercado
+metro,-2500.59,2024-08-21,Transporte
+app store,-2469.27,2024-12-12,Apps
+google play,-553.53,2024-09-29,Apps
+loja de roupa,-1562.25,2024-03-14,Roupas
+medico,-938.37,2024-09-17,Saude
+fast food,-1836.01,2024-07-13,Alimentacao
+delivery comida,-1563.48,2024-01-05,Delivery
+exame,-297.65,2024-03-26,Saude
+metro,-1766.72,2024-02-28,Transporte
+feira,-1428.28,2024-09-25,Mercado
+ifood,-1354.69,2024-05-30,Delivery
+prime video,-1171.95,2024-01-26,Assinaturas
+escola,-2366.17,2024-07-01,Educacao
+restaurante,-1625.83,2024-11-15,Alimentacao
+supermercado,-938.5,2024-08-24,Alimentacao
+remedio,-1621.1,2024-10-17,Saude
+material escolar,-1187.38,2025-01-01,Educacao
+cinema,-2760.07,2024-03-22,Lazer
+taxi,-480.78,2024-12-18,Transporte
+oleo,-741.47,2024-02-20,Veiculo
+medico,-175.11,2024-08-05,Saude
+delivery comida,-908.8,2025-01-14,Delivery
+internet,-1683.27,2024-08-10,Moradia
+camiseta,-242.42,2024-08-25,Roupas
+pix enviado,-485.29,2024-01-22,Transferencia
+metro,-1342.56,2024-07-30,Transporte
+hortifruti,-2917.3,2024-10-09,Mercado
+condominio,-2543.69,2024-01-09,Moradia
+aplicativo pago,-2079.02,2025-02-01,Apps
+lazer,-1998.54,2024-10-30,Lazer
+parque,-2431.57,2024-03-13,Lazer
+almoço,-2744.86,2024-07-20,Alimentacao
+parque,-1779.98,2024-10-14,Lazer
+app store,-2348.42,2024-08-19,Apps
+transferencia bancaria,-2019.95,2024-01-22,Transferencia
+app store,-1805.01,2024-03-02,Apps
+mercado,-341.09,2024-12-31,Alimentacao
+remedio,-1545.93,2024-05-19,Saude
+google play,-1983.78,2024-09-08,Apps
+escola,-2914.61,2024-07-26,Educacao
+ifood,-1027.35,2024-06-01,Delivery
+ifood,-1055.84,2025-01-24,Delivery
+remedio,-2349.09,2024-11-11,Saude
+curso,-382.48,2024-01-04,Educacao
+uber,-2713.91,2024-10-20,Transporte
+transferencia bancaria,-1668.7,2024-02-15,Transferencia
+consulta,-750.13,2024-08-13,Saude
+show,-2999.53,2024-04-09,Lazer
+manutencao,-2946.71,2024-01-08,Veiculo
+aplicativo pago,-2910.26,2025-02-01,Apps
+fast food,-1533.3,2024-05-06,Alimentacao
+google play,-228.25,2024-05-16,Apps
+loja de roupa,-660.81,2024-05-16,Roupas
+oleo,-167.91,2024-06-04,Veiculo
+exame,-2012.75,2024-08-13,Saude
+prime video,-1764.17,2025-01-24,Assinaturas
+loja de roupa,-2345.35,2024-12-07,Roupas
+parque,-2446.35,2024-09-30,Lazer
+curso,-1017.14,2024-05-01,Educacao
+consulta,-1552.4,2024-05-22,Saude
+supermercado,-288.97,2024-04-10,Alimentacao
+bonus,2315.97,2024-10-01,Receita
+calca,-905.05,2024-04-26,Roupas
+pix enviado,-2920.75,2024-03-10,Transferencia
+netflix,-902.78,2024-01-07,Assinaturas
+ifood,-2444.26,2025-01-08,Delivery
+calca,-658.19,2024-01-21,Roupas
+uber,-2349.46,2025-01-03,Transporte
+cinema,-1203.66,2024-03-15,Lazer
+hortifruti,-1830.66,2024-12-25,Mercado
+ifood,-1011.25,2024-07-15,Delivery
+internet,-661.03,2024-09-02,Moradia
+uber,-279.82,2024-03-12,Transporte
+iptu,-1442.33,2025-01-27,Moradia
+aplicativo pago,-1909.21,2024-04-14,Apps
+pix enviado,-113.95,2024-09-24,Transferencia
+fast food,-1027.24,2024-01-18,Alimentacao
+passagem,-7.8,2024-05-04,Transporte
+compra mercado,-1897.42,2024-04-12,Mercado
+delivery comida,-1245.45,2024-06-10,Delivery
+transferencia bancaria,-1098.61,2024-03-07,Transferencia
+netflix,-1905.56,2024-02-16,Assinaturas
+bonus,1067.17,2024-10-05,Receita
+almoço,-2147.57,2024-04-18,Alimentacao
+transferencia bancaria,-1131.93,2024-08-02,Transferencia
+google play,-2556.86,2025-01-06,Apps
+oleo,-886.22,2024-02-07,Veiculo
+hospital,-1980.26,2024-09-06,Saude
+prime video,-2765.83,2024-12-06,Assinaturas
+gasolina,-180.78,2024-11-08,Transporte
+remedio,-449.11,2024-07-19,Saude
+ifood,-929.28,2024-04-22,Delivery
+supermercado,-1529.7,2024-09-20,Alimentacao
+freela,2130.74,2025-01-20,Receita
+onibus,-627.65,2024-06-22,Transporte
+aplicativo pago,-2211.37,2024-04-12,Apps
+hortifruti,-1667.81,2024-02-09,Mercado
+cinema,-2608.22,2024-05-29,Lazer
+calca,-508.95,2024-10-07,Roupas
+assinatura app,-2623.62,2025-01-07,Assinaturas
+bar,-151.17,2024-07-27,Lazer
+jantar,-1636.67,2024-11-24,Alimentacao
+restaurante,-2928.57,2024-04-30,Alimentacao
+ifood,-2860.04,2024-06-07,Delivery
+salario,23.21,2024-05-03,Receita
+bar,-2658.9,2024-02-23,Lazer
+pix enviado,-971.49,2024-10-21,Transferencia
+hortifruti,-1984.14,2024-08-25,Mercado
+pix recebido,1428.31,2024-04-11,Receita
+google play,-166.6,2024-12-02,Apps
+pix recebido,574.6,2024-06-09,Receita
+luz,-629.93,2025-02-02,Moradia
+lazer,-1155.78,2024-07-10,Lazer
+fast food,-2899.88,2024-05-22,Alimentacao
+iptu,-2127.87,2024-08-19,Moradia
+sapato,-1029.98,2024-12-18,Roupas
+oleo,-2484.76,2024-12-24,Veiculo
+pix enviado,-1598.97,2024-08-15,Transferencia
+exame,-1882.19,2024-11-13,Saude
+delivery comida,-1485.0,2024-12-14,Delivery
+restaurante,-2171.97,2024-10-24,Alimentacao
+compra mercado,-696.63,2024-06-27,Mercado
+supermercado,-2765.77,2024-04-06,Alimentacao
+app store,-2385.4,2024-02-27,Apps
+pix enviado,-1538.07,2024-12-05,Transferencia
+iptu,-2530.87,2024-08-13,Moradia
+show,-2729.3,2024-07-22,Lazer
+sapato,-768.78,2024-07-21,Roupas
+pix enviado,-1635.29,2025-01-15,Transferencia
+pix recebido,2609.39,2024-02-24,Receita
+manutencao,-2576.57,2024-02-04,Veiculo
+lazer,-2183.23,2024-08-28,Lazer
+pneu,-880.89,2024-08-16,Veiculo
+delivery comida,-237.71,2024-02-29,Delivery
+farmacia,-658.78,2024-05-15,Saude
+metro,-351.37,2024-02-04,Transporte
+ifood,-1184.41,2024-10-18,Delivery
+assinatura app,-1843.59,2024-01-09,Assinaturas
+faculdade,-222.94,2024-10-30,Educacao
+spotify,-2601.65,2024-03-15,Assinaturas
+transferencia bancaria,-2370.57,2024-01-25,Transferencia
+delivery comida,-2248.7,2024-08-04,Delivery
+pneu,-2794.79,2024-08-15,Veiculo
+parque,-2216.41,2024-07-29,Lazer
+assinatura app,-2554.64,2024-08-08,Assinaturas
+internet,-2629.93,2024-11-26,Moradia
+sapato,-2370.79,2024-07-08,Roupas
+calca,-376.03,2024-11-19,Roupas
+farmacia,-1764.16,2024-09-18,Saude
+almoço,-290.16,2024-01-28,Alimentacao
+passagem,-2988.14,2024-01-11,Transporte
+aluguel,-686.75,2024-12-12,Moradia
+escola,-2330.99,2024-03-30,Educacao
+compra mercado,-2133.75,2024-09-04,Mercado
+pix recebido,227.35,2024-12-13,Receita
+seguro carro,-2755.83,2024-08-14,Veiculo
+transferencia bancaria,-1727.04,2024-05-05,Transferencia
+seguro carro,-1705.61,2024-06-20,Veiculo
+assinatura app,-1791.84,2024-10-07,Assinaturas
+calca,-1019.02,2024-09-10,Roupas
+salario,954.45,2024-08-29,Receita
+restaurante,-1988.12,2024-10-14,Alimentacao
+gasolina,-1216.27,2024-03-24,Transporte
+ifood,-2346.42,2024-02-05,Delivery
+passagem,-1178.1,2024-12-25,Transporte
+calca,-875.54,2024-02-03,Roupas
+escola,-754.94,2024-11-16,Educacao
+transferencia bancaria,-1275.94,2024-06-27,Transferencia
+ifood,-760.06,2025-01-05,Delivery
+aplicativo pago,-1457.19,2024-08-24,Apps
+hortifruti,-1758.8,2024-01-26,Mercado
+consulta,-386.6,2024-08-15,Saude
+app store,-1461.94,2024-09-15,Apps
+seguro carro,-1361.28,2024-04-08,Veiculo
+cinema,-1702.9,2024-05-18,Lazer
+uber,-1584.7,2024-12-29,Transporte
+pneu,-1274.57,2024-06-08,Veiculo
+pix enviado,-244.24,2024-10-17,Transferencia
+calca,-971.98,2024-04-23,Roupas
+transferencia bancaria,-1371.98,2024-10-27,Transferencia
+hortifruti,-503.38,2024-09-22,Mercado
+parque,-2788.13,2024-11-30,Lazer
+ifood,-645.81,2024-09-22,Delivery
+farmacia,-1511.77,2024-07-04,Saude
+app store,-282.5,2024-08-11,Apps
+manutencao,-930.27,2024-10-09,Veiculo
+faculdade,-643.96,2024-10-31,Educacao
+netflix,-51.06,2024-01-18,Assinaturas
+freela,1512.11,2024-05-19,Receita
+lanchonete,-1035.44,2025-01-23,Alimentacao
+delivery comida,-1224.92,2024-10-22,Delivery
+netflix,-623.76,2024-08-11,Assinaturas
+ifood,-2931.68,2024-01-27,Delivery
+feira,-1692.23,2024-10-26,Mercado
+seguro carro,-2392.51,2024-04-05,Veiculo
+delivery comida,-2260.61,2024-06-03,Delivery
+delivery comida,-2446.71,2025-01-17,Delivery
+manutencao,-2114.68,2024-06-16,Veiculo
+aluguel,-1793.15,2024-05-27,Moradia
+internet,-2388.68,2024-11-22,Moradia
+consulta,-2447.02,2024-09-12,Saude
+spotify,-1064.3,2024-09-05,Assinaturas
+almoço,-1269.11,2024-04-30,Alimentacao
+pix enviado,-953.28,2024-06-24,Transferencia
+app store,-1685.95,2024-09-02,Apps
+calca,-1596.01,2024-11-14,Roupas
+delivery comida,-2835.53,2024-11-19,Delivery
+salario,1432.74,2025-01-30,Receita
+seguro carro,-2609.97,2024-08-15,Veiculo
+app store,-1532.28,2024-08-14,Apps
+jantar,-25.93,2024-07-24,Alimentacao
+carona,-410.44,2024-09-26,Transporte
+ifood,-2421.32,2024-11-01,Delivery
+material escolar,-745.69,2024-07-04,Educacao
+netflix,-529.71,2025-01-15,Assinaturas
+compra mercado,-1980.99,2024-12-07,Mercado
+onibus,-1858.18,2024-10-07,Transporte
+camiseta,-2351.06,2024-12-30,Roupas
+curso,-2425.48,2024-10-17,Educacao
+remedio,-284.34,2024-10-15,Saude
+farmacia,-2078.68,2024-02-20,Saude
+show,-2016.85,2025-01-24,Lazer
+calca,-860.26,2024-07-22,Roupas
+iptu,-2328.66,2024-11-02,Moradia
+transferencia bancaria,-1830.37,2024-10-09,Transferencia
+calca,-14.57,2024-05-18,Roupas
+taxi,-58.44,2024-09-23,Transporte
+sapato,-727.21,2024-06-05,Roupas
+luz,-1745.68,2024-02-05,Moradia
+app store,-1589.16,2024-06-18,Apps
+jantar,-301.18,2025-01-16,Alimentacao
+ifood,-2941.18,2024-02-13,Delivery
+pix recebido,1777.2,2024-02-13,Receita
+netflix,-1631.04,2024-05-03,Assinaturas
+metro,-88.67,2024-04-15,Transporte
+restaurante,-316.95,2024-01-16,Alimentacao
+fast food,-1545.59,2024-06-02,Alimentacao
+onibus,-926.97,2024-05-20,Transporte
+pix enviado,-1786.37,2024-08-09,Transferencia
+assinatura app,-571.83,2024-06-17,Assinaturas
+agua,-1948.06,2025-01-05,Moradia
+almoço,-1021.06,2024-02-02,Alimentacao
+feira,-1482.67,2024-02-16,Mercado
+spotify,-549.59,2024-05-26,Assinaturas
+taxi,-2972.32,2024-01-10,Transporte
+uber,-788.37,2024-07-03,Transporte
+ifood,-399.67,2024-08-25,Delivery
+sapato,-498.02,2024-11-03,Roupas
+mercado,-232.1,2024-11-19,Alimentacao
+parque,-1072.26,2024-04-15,Lazer
+manutencao,-1576.23,2024-04-19,Veiculo
+exame,-1011.22,2025-01-30,Saude
+hortifruti,-163.26,2024-09-08,Mercado
+iptu,-1333.34,2024-04-27,Moradia
+oficina,-1879.51,2024-09-16,Veiculo
+calca,-2129.4,2024-09-26,Roupas
+pneu,-766.29,2025-01-10,Veiculo
+assinatura app,-67.56,2024-04-27,Assinaturas
+parque,-687.58,2024-11-24,Lazer
+lanchonete,-2671.89,2024-01-26,Alimentacao
+app store,-139.01,2024-06-04,Apps
+faculdade,-1958.65,2025-02-04,Educacao
+prime video,-592.21,2025-01-20,Assinaturas
+calca,-79.53,2024-04-26,Roupas
+ifood,-1121.69,2024-06-27,Delivery
+prime video,-532.34,2024-05-03,Assinaturas
+aluguel,-2809.42,2024-04-03,Moradia
+compra mercado,-2273.83,2024-10-31,Mercado
+oleo,-2795.81,2024-06-22,Veiculo
+google play,-2030.05,2024-11-26,Apps
+app store,-1637.16,2024-07-18,Apps
+pix enviado,-379.45,2024-07-22,Transferencia
+oleo,-2758.27,2024-06-15,Veiculo
+faculdade,-492.17,2025-01-31,Educacao
+material escolar,-1385.97,2024-11-12,Educacao
+aplicativo pago,-1370.93,2024-11-07,Apps
+aplicativo pago,-949.79,2024-08-06,Apps
+loja de roupa,-2704.75,2024-10-28,Roupas
+agua,-2730.7,2024-11-13,Moradia
+freela,1458.33,2024-06-16,Receita
+aplicativo pago,-2577.85,2024-02-18,Apps
+escola,-157.25,2024-01-16,Educacao
+material escolar,-318.71,2024-08-24,Educacao
+medico,-227.17,2024-10-12,Saude
+assinatura app,-2815.0,2024-10-29,Assinaturas
+fast food,-2425.1,2025-01-16,Alimentacao
+netflix,-1681.31,2024-08-14,Assinaturas
+gasolina,-90.13,2024-11-02,Transporte
+app store,-2319.49,2024-09-26,Apps
+ifood,-2425.87,2024-08-22,Delivery
+google play,-2379.96,2024-02-19,Apps
+mercado,-1507.61,2024-10-07,Alimentacao
+faculdade,-596.25,2024-10-07,Educacao
+ifood,-2567.87,2024-10-28,Delivery
+loja de roupa,-699.92,2024-10-08,Roupas
+prime video,-2173.46,2024-11-10,Assinaturas
+camiseta,-2327.63,2025-01-26,Roupas
+freela,1263.37,2024-06-02,Receita
+lavagem,-1165.98,2024-09-05,Veiculo
+material escolar,-247.43,2024-08-31,Educacao
+escola,-1311.0,2025-01-01,Educacao
+aplicativo pago,-927.05,2024-05-20,Apps
+consulta,-78.74,2024-11-27,Saude
+carona,-1048.58,2024-05-15,Transporte
+prime video,-740.3,2024-08-23,Assinaturas
+ifood,-2031.95,2024-07-05,Delivery
+internet,-436.51,2024-09-18,Moradia
+delivery comida,-2863.21,2024-10-04,Delivery
+show,-2181.48,2024-07-05,Lazer
+faculdade,-688.4,2024-12-08,Educacao
+pix enviado,-1741.41,2024-12-27,Transferencia
+condominio,-2569.63,2024-12-10,Moradia
+medico,-2528.17,2024-07-14,Saude
+transferencia bancaria,-2809.36,2024-09-20,Transferencia
+farmacia,-2369.54,2024-05-05,Saude
+faculdade,-1625.68,2025-01-23,Educacao
+assinatura app,-1280.04,2024-07-22,Assinaturas
+delivery comida,-50.53,2024-10-20,Delivery
+luz,-2094.03,2024-12-07,Moradia
+curso,-1189.53,2024-12-13,Educacao
+fast food,-433.32,2025-01-30,Alimentacao
+compra mercado,-2930.45,2024-03-28,Mercado
+pneu,-610.54,2024-05-01,Veiculo
+freela,2144.0,2024-04-24,Receita
+bar,-897.71,2025-01-06,Lazer
+medico,-1672.33,2025-01-28,Saude
+lazer,-2641.14,2025-01-07,Lazer
+pix enviado,-2447.52,2024-01-20,Transferencia
+faculdade,-324.64,2024-07-26,Educacao
+ifood,-77.88,2024-07-06,Delivery
+escola,-2462.48,2024-11-11,Educacao
+parque,-143.47,2024-08-06,Lazer
+prime video,-745.75,2024-04-26,Assinaturas
+ifood,-2542.03,2024-12-18,Delivery
+fast food,-1907.14,2024-12-20,Alimentacao
+sapato,-484.25,2024-05-17,Roupas
+sapato,-2707.65,2024-10-08,Roupas
+escola,-1892.74,2025-01-16,Educacao
+spotify,-523.15,2024-08-31,Assinaturas
+pix recebido,1278.85,2024-03-26,Receita
+fast food,-1450.32,2024-10-15,Alimentacao
+hospital,-2893.69,2024-06-23,Saude
+remedio,-2829.98,2024-08-18,Saude
+loja de roupa,-1126.14,2024-07-28,Roupas
+netflix,-2752.04,2024-10-21,Assinaturas
+aluguel,-528.71,2024-07-15,Moradia
+freela,439.32,2024-02-19,Receita
+compra mercado,-2269.75,2024-02-27,Mercado
+lavagem,-2200.37,2024-04-16,Veiculo
+delivery comida,-1941.65,2024-01-26,Delivery
+calca,-2175.53,2024-04-20,Roupas
+pix recebido,930.41,2024-04-24,Receita
+delivery comida,-2207.55,2024-01-07,Delivery
+internet,-645.69,2024-02-21,Moradia
+google play,-1920.09,2024-06-03,Apps
+transferencia bancaria,-1810.27,2024-08-16,Transferencia
+lazer,-1959.67,2025-01-17,Lazer
+onibus,-724.25,2025-02-03,Transporte
+compra mercado,-1106.95,2024-05-20,Mercado
+delivery comida,-2932.37,2024-04-28,Delivery
+prime video,-78.37,2024-03-15,Assinaturas
+parque,-1237.63,2024-09-23,Lazer
+lazer,-502.42,2025-01-07,Lazer
+sapato,-118.42,2024-12-27,Roupas
+oficina,-2183.75,2024-04-30,Veiculo
+delivery comida,-622.17,2024-12-27,Delivery
+curso,-1422.09,2024-05-24,Educacao
+aplicativo pago,-2455.97,2024-04-16,Apps
+ifood,-884.02,2024-10-31,Delivery
+almoço,-131.76,2024-02-27,Alimentacao
+aplicativo pago,-1204.76,2024-09-12,Apps
+feira,-2222.18,2024-02-22,Mercado
+hortifruti,-1161.28,2024-04-28,Mercado
+prime video,-361.61,2024-04-16,Assinaturas
+manutencao,-2287.81,2024-02-28,Veiculo
+show,-402.06,2024-01-14,Lazer
+transferencia bancaria,-1932.45,2024-08-28,Transferencia
+material escolar,-231.02,2024-08-28,Educacao
+carona,-1164.38,2024-10-13,Transporte
+jantar,-63.87,2024-03-14,Alimentacao
+luz,-2921.29,2024-12-26,Moradia
+gasolina,-1678.89,2024-01-22,Transporte
+iptu,-1076.14,2025-01-16,Moradia
+assinatura app,-1405.68,2025-01-02,Assinaturas
+aplicativo pago,-2962.51,2024-09-23,Apps
+parque,-505.97,2024-01-06,Lazer
+cinema,-594.47,2024-07-26,Lazer
+agua,-649.06,2024-06-23,Moradia
+netflix,-159.26,2024-05-05,Assinaturas
+luz,-2413.32,2024-11-03,Moradia
+google play,-419.92,2024-06-29,Apps
+pneu,-2242.66,2025-01-02,Veiculo
+pix enviado,-705.77,2024-07-17,Transferencia
+pix enviado,-2235.26,2024-10-05,Transferencia
+camiseta,-1287.57,2025-01-27,Roupas
+transferencia bancaria,-2491.82,2024-03-27,Transferencia
+sapato,-1396.73,2024-05-22,Roupas
+luz,-2932.37,2025-01-18,Moradia
+condominio,-118.7,2024-02-03,Moradia
+hortifruti,-490.66,2024-06-16,Mercado
+sapato,-17.81,2024-03-24,Roupas
+camiseta,-313.47,2025-01-29,Roupas
+freela,1077.55,2024-10-29,Receita
+spotify,-1012.33,2024-06-19,Assinaturas
+google play,-2526.12,2025-01-21,Apps
+escola,-2314.47,2024-06-14,Educacao
+escola,-265.73,2024-06-26,Educacao
+ifood,-252.74,2024-03-02,Delivery
+feira,-808.99,2024-06-02,Mercado
+oleo,-1704.48,2024-02-01,Veiculo
+compra mercado,-2504.9,2024-02-18,Mercado
+netflix,-352.25,2024-03-01,Assinaturas
+aplicativo pago,-1603.74,2024-03-01,Apps
+salario,404.47,2024-04-19,Receita
+google play,-1210.6,2024-05-22,Apps
+sapato,-2760.53,2024-07-30,Roupas
+curso,-525.31,2024-09-28,Educacao
+transferencia bancaria,-932.93,2024-04-03,Transferencia
+show,-2061.21,2024-06-23,Lazer
+metro,-2286.46,2024-04-14,Transporte
+salario,525.67,2024-07-22,Receita
+ifood,-1825.18,2024-10-24,Delivery
+compra mercado,-2363.8,2024-01-02,Mercado
+pneu,-2815.31,2024-02-21,Veiculo
+bonus,1423.7,2024-03-31,Receita
+show,-631.03,2024-01-17,Lazer
+farmacia,-2541.28,2024-01-23,Saude
+prime video,-227.05,2024-12-26,Assinaturas
+material escolar,-1222.17,2024-10-19,Educacao
+internet,-295.81,2024-08-03,Moradia
+transferencia bancaria,-921.9,2024-01-31,Transferencia
+lazer,-749.96,2024-08-22,Lazer
+consulta,-563.27,2024-06-26,Saude
+pix enviado,-2341.85,2024-04-03,Transferencia
+restaurante,-582.73,2024-12-16,Alimentacao
+spotify,-2666.81,2024-04-18,Assinaturas
+bonus,1277.82,2024-07-23,Receita
+prime video,-2444.94,2024-12-30,Assinaturas
+sapato,-334.29,2024-11-02,Roupas
+sapato,-1718.2,2024-11-14,Roupas
+netflix,-2762.48,2024-07-02,Assinaturas
+oficina,-2376.11,2025-01-10,Veiculo
+loja de roupa,-1724.32,2024-04-03,Roupas
+prime video,-1788.32,2024-06-03,Assinaturas
+uber,-1496.58,2024-08-21,Transporte
+fast food,-789.54,2024-02-13,Alimentacao
+gasolina,-1773.98,2024-12-09,Transporte
+jantar,-627.44,2024-03-23,Alimentacao
+pix enviado,-954.4,2024-10-01,Transferencia
+pix enviado,-1236.82,2024-09-15,Transferencia
+iptu,-2806.76,2024-02-24,Moradia
+manutencao,-238.8,2024-08-16,Veiculo
+aplicativo pago,-559.86,2024-12-18,Apps
+curso,-1577.25,2024-09-16,Educacao
+compra mercado,-2076.16,2024-07-12,Mercado
+assinatura app,-2599.19,2025-01-14,Assinaturas
+faculdade,-939.51,2024-08-01,Educacao
+metro,-1499.99,2024-12-20,Transporte
+hortifruti,-964.08,2024-01-27,Mercado
+remedio,-601.5,2024-07-19,Saude
+freela,2793.46,2024-09-30,Receita
+pneu,-2295.73,2024-12-11,Veiculo
+supermercado,-1018.27,2024-12-17,Alimentacao
+netflix,-719.36,2024-09-26,Assinaturas
+sapato,-349.34,2024-04-03,Roupas
+freela,1046.32,2024-06-09,Receita
+feira,-1825.1,2024-09-04,Mercado
+consulta,-500.65,2024-06-14,Saude
+feira,-1052.73,2024-01-04,Mercado
+farmacia,-1259.14,2024-02-12,Saude
+assinatura app,-25.31,2024-01-04,Assinaturas
+manutencao,-94.36,2024-04-30,Veiculo
+bar,-6.22,2024-09-05,Lazer
+internet,-123.27,2024-09-10,Moradia
+jantar,-973.43,2025-01-18,Alimentacao
+luz,-271.23,2024-01-28,Moradia
+escola,-348.0,2024-02-04,Educacao
+lanchonete,-721.24,2024-04-22,Alimentacao
+aluguel,-2810.86,2024-05-25,Moradia
+gasolina,-2996.26,2024-01-21,Transporte
+delivery comida,-2813.19,2024-12-31,Delivery
+transferencia bancaria,-964.56,2024-07-05,Transferencia
+prime video,-2274.87,2024-02-03,Assinaturas
+curso,-1988.14,2025-01-22,Educacao
+exame,-39.43,2024-07-07,Saude
+sapato,-966.04,2024-12-30,Roupas
+pix recebido,2283.03,2024-07-07,Receita
+gasolina,-2111.81,2024-04-13,Transporte
+gasolina,-2237.52,2024-05-18,Transporte
+supermercado,-2327.63,2024-08-09,Alimentacao
+exame,-754.35,2024-02-18,Saude
+seguro carro,-2041.28,2024-09-06,Veiculo
+ifood,-1506.05,2024-02-01,Delivery
+pneu,-2599.12,2024-07-17,Veiculo
+aplicativo pago,-1495.41,2024-01-05,Apps
+aplicativo pago,-1624.11,2024-05-22,Apps
+freela,477.1,2024-08-26,Receita
+oleo,-1188.12,2024-07-07,Veiculo
+bar,-728.88,2024-04-28,Lazer
+jantar,-2214.35,2024-08-17,Alimentacao
+carona,-2165.13,2024-09-10,Transporte
+gasolina,-1121.56,2024-03-10,Transporte
+pix enviado,-949.72,2025-01-24,Transferencia
+oficina,-2539.22,2024-04-22,Veiculo
+passagem,-2157.04,2024-08-18,Transporte
+farmacia,-2928.62,2024-09-10,Saude
+fast food,-1586.63,2024-09-02,Alimentacao
+seguro carro,-2544.91,2025-02-01,Veiculo
+show,-1064.36,2024-04-01,Lazer
+oleo,-1139.71,2024-06-03,Veiculo
+faculdade,-2448.03,2025-01-31,Educacao
+hospital,-1054.64,2024-11-05,Saude
+sapato,-1119.94,2024-04-30,Roupas
+pix enviado,-831.49,2024-02-20,Transferencia
+agua,-1481.56,2024-05-08,Moradia
+spotify,-1180.34,2025-02-03,Assinaturas
+assinatura app,-2259.1,2024-01-03,Assinaturas
+cinema,-1341.15,2024-08-16,Lazer
+manutencao,-84.07,2024-12-24,Veiculo
+parque,-1358.83,2024-01-08,Lazer
+mercado,-895.77,2024-05-10,Alimentacao
+assinatura app,-2948.84,2024-09-30,Assinaturas
+prime video,-935.21,2024-08-10,Assinaturas
+pix enviado,-583.75,2024-08-12,Transferencia
+feira,-2068.13,2024-11-24,Mercado
+consulta,-1230.93,2024-03-01,Saude
+curso,-286.51,2025-01-27,Educacao
+escola,-299.88,2024-08-21,Educacao
+transferencia bancaria,-1393.11,2024-10-10,Transferencia
+consulta,-2316.72,2024-05-18,Saude
+curso,-2821.98,2024-04-08,Educacao
+exame,-285.69,2025-01-28,Saude
+restaurante,-1443.34,2024-04-17,Alimentacao
+app store,-2125.82,2024-08-03,Apps
+pix enviado,-665.95,2024-08-28,Transferencia
+iptu,-1707.91,2024-02-22,Moradia
+feira,-934.7,2024-09-15,Mercado
+faculdade,-1429.52,2024-12-28,Educacao
+mercado,-1173.32,2024-11-06,Alimentacao
+app store,-1820.22,2024-03-14,Apps
+freela,764.7,2024-12-19,Receita
+delivery comida,-998.32,2024-08-04,Delivery
+pix enviado,-1777.82,2024-03-05,Transferencia
+seguro carro,-1238.69,2024-06-22,Veiculo
+aplicativo pago,-752.47,2024-05-23,Apps
+transferencia bancaria,-856.81,2025-01-23,Transferencia
+google play,-267.55,2024-10-18,Apps
+sapato,-73.39,2024-08-26,Roupas
+app store,-2438.2,2025-01-03,Apps
+sapato,-2826.67,2024-11-21,Roupas
+loja de roupa,-2129.36,2025-02-02,Roupas
+agua,-1975.3,2024-03-21,Moradia
+seguro carro,-1076.33,2024-12-07,Veiculo
+sapato,-2367.54,2025-01-25,Roupas
+almoço,-791.12,2024-02-07,Alimentacao
+feira,-1793.94,2024-09-08,Mercado
+taxi,-1138.12,2024-07-12,Transporte
+medico,-347.06,2024-03-07,Saude
+almoço,-695.53,2024-02-20,Alimentacao
+uber,-2708.66,2025-01-05,Transporte
+ifood,-1964.5,2024-10-25,Delivery
+supermercado,-530.33,2024-06-17,Alimentacao
+metro,-1649.39,2024-05-03,Transporte
+prime video,-2406.58,2024-03-04,Assinaturas
+freela,2704.67,2024-12-06,Receita
+oficina,-1767.61,2024-10-14,Veiculo
+freela,1969.07,2024-07-21,Receita
+agua,-2529.17,2025-01-01,Moradia
+curso,-1986.91,2024-11-02,Educacao
+taxi,-1815.37,2024-06-03,Transporte
+luz,-1081.04,2024-04-09,Moradia
+onibus,-1293.79,2024-01-20,Transporte
+show,-2067.31,2025-01-05,Lazer
+remedio,-1205.04,2024-02-09,Saude
+remedio,-1176.13,2024-04-18,Saude
+ifood,-207.44,2024-10-03,Delivery
+seguro carro,-2779.88,2024-06-02,Veiculo
+metro,-2548.82,2024-04-06,Transporte
+consulta,-310.15,2024-09-30,Saude
+pix enviado,-2822.92,2024-03-06,Transferencia
+cinema,-2624.61,2024-05-10,Lazer
+remedio,-1017.72,2024-08-05,Saude
+feira,-257.18,2024-06-30,Mercado
+pix enviado,-1331.78,2024-05-03,Transferencia
+internet,-367.01,2024-08-18,Moradia
+condominio,-586.59,2024-11-19,Moradia
+faculdade,-1580.38,2024-08-21,Educacao
+medico,-2357.72,2024-07-22,Saude
+almoço,-183.0,2024-09-16,Alimentacao
+condominio,-1439.45,2024-09-12,Moradia
+aplicativo pago,-1068.69,2024-03-29,Apps
+bonus,2473.29,2024-06-28,Receita
+consulta,-2512.18,2024-01-12,Saude
+spotify,-2230.31,2024-01-03,Assinaturas
+feira,-351.27,2025-01-08,Mercado
+bar,-2624.16,2025-01-24,Lazer
+medico,-1822.49,2024-02-22,Saude
+exame,-1465.97,2024-01-23,Saude
+compra mercado,-503.33,2025-01-08,Mercado
+lazer,-913.45,2024-09-12,Lazer
+iptu,-829.97,2024-01-16,Moradia
+transferencia bancaria,-2044.31,2024-10-17,Transferencia
+pix recebido,2616.57,2024-09-11,Receita
+delivery comida,-2117.95,2024-02-18,Delivery
+loja de roupa,-1451.99,2024-07-24,Roupas
+feira,-1248.12,2024-04-21,Mercado
+show,-1543.1,2024-06-27,Lazer
+jantar,-2102.81,2024-10-26,Alimentacao
+app store,-1611.82,2024-06-24,Apps
+almoço,-1828.73,2024-10-12,Alimentacao
+uber,-273.92,2024-07-26,Transporte
+almoço,-1547.72,2024-01-01,Alimentacao
+agua,-1113.88,2024-05-29,Moradia
+condominio,-1245.25,2024-03-27,Moradia
+condominio,-339.31,2024-07-15,Moradia
+gasolina,-2057.95,2024-04-12,Transporte
+onibus,-2483.99,2024-01-29,Transporte
+app store,-20.05,2024-01-10,Apps
+cinema,-2349.12,2024-11-27,Lazer
+freela,1651.13,2024-02-03,Receita
+calca,-1830.07,2024-05-16,Roupas
+salario,2385.35,2024-12-14,Receita
+curso,-2113.0,2024-11-01,Educacao
+netflix,-1869.96,2024-05-02,Assinaturas
+medico,-1106.2,2024-03-23,Saude
+almoço,-496.31,2024-03-02,Alimentacao
+lazer,-1483.91,2024-05-16,Lazer
+camiseta,-2977.84,2024-08-26,Roupas
+assinatura app,-1050.33,2024-07-25,Assinaturas
+oficina,-2698.81,2024-02-27,Veiculo
+restaurante,-935.29,2024-10-13,Alimentacao
+google play,-1132.02,2024-07-27,Apps
+transferencia bancaria,-2219.5,2024-12-19,Transferencia
+loja de roupa,-2254.32,2024-07-18,Roupas
+fast food,-101.66,2025-01-05,Alimentacao
+salario,1300.26,2024-05-16,Receita
+calca,-126.24,2024-11-09,Roupas
+passagem,-999.17,2024-06-10,Transporte
+pix enviado,-1181.94,2024-03-09,Transferencia
+exame,-1212.61,2024-01-20,Saude
+freela,1328.49,2024-06-24,Receita
+transferencia bancaria,-1197.99,2024-09-08,Transferencia
+lanchonete,-1092.96,2024-05-08,Alimentacao
+passagem,-611.13,2024-08-27,Transporte
+freela,203.52,2024-02-01,Receita
+lavagem,-12.06,2024-05-19,Veiculo
+calca,-713.62,2024-02-01,Roupas
+pneu,-2970.64,2025-01-09,Veiculo
+faculdade,-2602.17,2024-08-01,Educacao
+netflix,-148.64,2024-03-19,Assinaturas
+ifood,-1235.53,2024-10-31,Delivery
+material escolar,-2895.22,2024-05-31,Educacao
+oficina,-146.87,2024-07-14,Veiculo
+restaurante,-474.29,2025-01-06,Alimentacao
+transferencia bancaria,-1061.98,2024-02-12,Transferencia
+farmacia,-1536.02,2024-06-05,Saude
+delivery comida,-1973.21,2024-12-26,Delivery
+luz,-2651.09,2025-01-08,Moradia
+material escolar,-250.98,2024-11-25,Educacao
+jantar,-2263.22,2024-01-15,Alimentacao
+faculdade,-2373.81,2024-04-24,Educacao
+google play,-2506.4,2024-05-03,Apps
+restaurante,-1157.31,2024-02-01,Alimentacao
+app store,-1027.45,2024-08-25,Apps
+cinema,-129.55,2024-11-21,Lazer
+seguro carro,-83.8,2024-04-07,Veiculo
+pneu,-91.88,2024-10-06,Veiculo
+bonus,2178.37,2025-01-24,Receita
+jantar,-1014.18,2024-07-09,Alimentacao
+freela,2778.8,2025-01-22,Receita
+lavagem,-2695.69,2024-06-15,Veiculo
+pix recebido,949.69,2024-09-20,Receita
+curso,-1624.76,2024-03-21,Educacao
+remedio,-2456.18,2024-02-14,Saude
+faculdade,-2405.51,2024-11-12,Educacao
+delivery comida,-48.85,2024-03-01,Delivery
+ifood,-727.55,2024-10-07,Delivery
+lazer,-117.15,2024-12-12,Lazer
+app store,-581.12,2024-11-20,Apps
+feira,-229.53,2024-02-11,Mercado
+hospital,-533.69,2024-04-12,Saude
+sapato,-1506.34,2025-01-19,Roupas
+taxi,-2851.4,2024-11-06,Transporte
+compra mercado,-982.07,2024-11-17,Mercado
+parque,-1551.56,2024-07-06,Lazer
+mercado,-949.07,2024-10-18,Alimentacao
+material escolar,-2129.74,2024-09-21,Educacao
+assinatura app,-2914.2,2025-01-13,Assinaturas
+lanchonete,-1544.95,2024-10-27,Alimentacao
+freela,2757.5,2024-01-03,Receita
+compra mercado,-527.07,2024-02-28,Mercado
+lavagem,-1451.93,2024-05-03,Veiculo
+internet,-2114.32,2024-06-24,Moradia
+sapato,-853.33,2024-03-11,Roupas
+sapato,-2032.87,2024-06-10,Roupas
+internet,-2785.16,2024-12-27,Moradia
+farmacia,-2260.06,2024-04-10,Saude
+aluguel,-1319.15,2024-03-28,Moradia
+gasolina,-289.56,2024-03-08,Transporte
+calca,-242.06,2024-07-30,Roupas
+pix enviado,-1941.21,2024-09-27,Transferencia
+transferencia bancaria,-1374.56,2024-05-27,Transferencia
+material escolar,-2086.1,2024-01-26,Educacao
+exame,-848.79,2024-10-30,Saude
+delivery comida,-1893.38,2024-10-07,Delivery
+curso,-2897.0,2024-04-11,Educacao
+escola,-1368.87,2024-12-16,Educacao
+internet,-167.62,2024-12-18,Moradia
+fast food,-2620.22,2024-11-21,Alimentacao
+camiseta,-2804.12,2025-01-30,Roupas
+app store,-2730.57,2024-08-20,Apps
+pix recebido,233.5,2024-08-23,Receita
+lazer,-1845.37,2024-04-28,Lazer
+hortifruti,-1263.07,2024-09-09,Mercado
+lazer,-2315.14,2024-02-03,Lazer
+hortifruti,-765.35,2024-12-14,Mercado
+farmacia,-1828.65,2024-12-07,Saude
+internet,-2704.64,2024-04-20,Moradia
+faculdade,-2679.55,2024-08-11,Educacao
+loja de roupa,-2842.61,2024-04-29,Roupas
+compra mercado,-243.39,2025-01-20,Mercado
+escola,-2749.91,2024-11-20,Educacao
+compra mercado,-1701.07,2024-07-05,Mercado
+sapato,-2229.8,2024-04-11,Roupas
+pix recebido,2049.37,2024-04-15,Receita
+salario,1516.75,2024-12-01,Receita
+farmacia,-13.4,2024-12-06,Saude
+cinema,-63.02,2025-01-10,Lazer
+sapato,-973.31,2024-07-05,Roupas
+curso,-2376.22,2024-09-29,Educacao
+agua,-1661.77,2024-03-04,Moradia
+medico,-1095.01,2024-10-23,Saude
+google play,-2329.27,2024-09-24,Apps
+transferencia bancaria,-1126.03,2024-06-04,Transferencia
+pix enviado,-1307.63,2024-01-06,Transferencia
+curso,-2960.35,2024-10-10,Educacao
+pix enviado,-655.94,2024-03-10,Transferencia
+compra mercado,-486.86,2024-12-20,Mercado
+almoço,-92.94,2024-11-12,Alimentacao
+delivery comida,-1611.11,2024-03-07,Delivery
+salario,1123.59,2024-08-12,Receita
+ifood,-2700.13,2024-12-18,Delivery
+camiseta,-1029.53,2024-09-21,Roupas
+feira,-217.45,2025-01-30,Mercado
+ifood,-2405.53,2024-12-24,Delivery
+faculdade,-755.36,2024-06-30,Educacao
+loja de roupa,-2029.16,2024-03-13,Roupas
+supermercado,-568.13,2024-04-12,Alimentacao
+delivery comida,-1036.22,2024-03-14,Delivery
+luz,-1404.16,2024-10-20,Moradia
+passagem,-2298.72,2024-08-06,Transporte
+remedio,-1697.06,2024-07-05,Saude
+spotify,-1789.22,2024-04-27,Assinaturas
+condominio,-2158.43,2024-09-22,Moradia
+oficina,-2060.65,2025-01-28,Veiculo
+prime video,-2532.09,2024-08-13,Assinaturas
+bonus,2228.65,2024-07-22,Receita
+medico,-169.18,2024-09-06,Saude
+spotify,-2474.96,2024-11-14,Assinaturas
+material escolar,-1972.5,2024-11-10,Educacao
+bar,-187.81,2024-07-27,Lazer
+passagem,-2023.24,2024-11-27,Transporte
+oficina,-752.52,2024-07-19,Veiculo
+pix enviado,-385.22,2024-09-19,Transferencia
+curso,-1439.96,2024-10-01,Educacao
+transferencia bancaria,-302.23,2024-10-09,Transferencia
+hospital,-409.19,2024-07-04,Saude
+show,-894.28,2024-07-19,Lazer
+loja de roupa,-2073.22,2024-10-27,Roupas
+taxi,-216.2,2024-11-07,Transporte
+passagem,-2077.39,2024-12-13,Transporte
+oleo,-85.19,2024-11-17,Veiculo
+ifood,-2018.62,2024-05-22,Delivery
+agua,-1208.64,2024-06-05,Moradia
+ifood,-2093.44,2024-06-29,Delivery
+google play,-2724.77,2024-06-01,Apps
+agua,-318.37,2024-10-11,Moradia
+escola,-400.38,2024-12-29,Educacao
+bar,-2137.99,2024-05-29,Lazer
+farmacia,-1466.5,2024-01-25,Saude
+feira,-553.98,2024-02-01,Mercado
+show,-2983.82,2024-06-08,Lazer
+hospital,-224.92,2025-01-30,Saude
+passagem,-2765.76,2024-01-18,Transporte
+ifood,-600.22,2024-09-15,Delivery
+sapato,-2838.72,2024-01-31,Roupas
+delivery comida,-732.05,2024-07-06,Delivery
+pix enviado,-449.44,2024-08-04,Transferencia
+prime video,-2001.03,2024-12-04,Assinaturas
+medico,-1579.91,2025-01-21,Saude
+aplicativo pago,-1069.91,2024-01-23,Apps
+aplicativo pago,-2074.27,2024-04-23,Apps
+faculdade,-254.44,2024-08-25,Educacao
+passagem,-601.19,2024-12-06,Transporte
+taxi,-2981.75,2025-02-02,Transporte
+transferencia bancaria,-2794.28,2024-10-06,Transferencia
+remedio,-1730.28,2024-05-15,Saude
+medico,-2724.52,2024-07-27,Saude
+compra mercado,-1855.78,2024-04-06,Mercado
+curso,-1800.65,2024-09-23,Educacao
+iptu,-621.88,2024-12-29,Moradia
+oficina,-2637.52,2024-07-08,Veiculo
+salario,765.21,2024-07-12,Receita
+exame,-1852.29,2024-07-20,Saude
+pix enviado,-244.55,2024-11-19,Transferencia
+freela,2726.32,2024-12-26,Receita
+delivery comida,-1171.64,2025-01-13,Delivery
+google play,-2983.35,2024-02-15,Apps
+sapato,-713.54,2024-12-13,Roupas
+loja de roupa,-505.79,2024-03-15,Roupas
+ifood,-2130.38,2024-07-01,Delivery
+loja de roupa,-2242.81,2024-01-24,Roupas
+bonus,2357.55,2024-05-25,Receita
+gasolina,-173.47,2024-04-29,Transporte
+lanchonete,-205.61,2025-01-16,Alimentacao
+camiseta,-760.93,2024-04-09,Roupas
+bonus,2173.2,2024-09-29,Receita
+mercado,-2127.21,2024-10-20,Alimentacao
+bar,-154.31,2024-08-06,Lazer
+aplicativo pago,-2860.48,2024-03-02,Apps
+gasolina,-1610.23,2024-02-26,Transporte
+internet,-2924.94,2024-04-14,Moradia
+sapato,-818.52,2024-03-20,Roupas
+spotify,-2332.08,2025-01-10,Assinaturas
+google play,-2331.04,2024-01-06,Apps
+ifood,-1167.02,2024-10-29,Delivery
+pix enviado,-1291.51,2024-11-04,Transferencia
+transferencia bancaria,-1022.69,2024-03-04,Transferencia
+manutencao,-1907.41,2024-06-16,Veiculo
+remedio,-1477.15,2024-04-02,Saude
+iptu,-1410.8,2024-09-21,Moradia
+medico,-555.45,2024-12-29,Saude
+google play,-1094.81,2024-11-10,Apps
+aplicativo pago,-2998.91,2024-07-13,Apps
+iptu,-2485.1,2024-08-01,Moradia
+ifood,-2569.55,2024-04-27,Delivery
+calca,-2905.04,2024-05-05,Roupas
+hortifruti,-1042.87,2024-12-16,Mercado
+passagem,-411.4,2024-08-30,Transporte
+escola,-701.73,2024-07-06,Educacao
+uber,-1169.8,2025-01-16,Transporte
+transferencia bancaria,-2764.68,2024-01-17,Transferencia
+condominio,-589.56,2024-06-12,Moradia
+almoço,-2675.62,2024-09-20,Alimentacao
+loja de roupa,-863.89,2024-11-16,Roupas
+pix recebido,2429.01,2024-02-21,Receita
+cinema,-443.96,2024-06-25,Lazer
+faculdade,-2393.74,2024-09-03,Educacao
+aplicativo pago,-468.23,2024-12-20,Apps
+freela,1112.57,2024-12-27,Receita
+restaurante,-260.91,2024-11-14,Alimentacao
+passagem,-1736.5,2024-11-06,Transporte
+ifood,-2661.45,2025-01-14,Delivery
+hospital,-2666.78,2025-01-18,Saude
+manutencao,-2232.35,2024-07-31,Veiculo
+aplicativo pago,-2582.98,2024-09-14,Apps
+pneu,-844.17,2024-01-18,Veiculo
+fast food,-1311.72,2024-08-01,Alimentacao
+salario,706.85,2024-10-30,Receita
+remedio,-1768.02,2025-02-02,Saude
+taxi,-2895.94,2024-08-17,Transporte
+transferencia bancaria,-2952.4,2024-05-21,Transferencia
+sapato,-28.29,2024-01-01,Roupas
+remedio,-482.27,2024-04-25,Saude
+almoço,-1953.13,2025-02-01,Alimentacao
+transferencia bancaria,-93.92,2024-04-02,Transferencia
+material escolar,-729.58,2024-05-24,Educacao
+compra mercado,-438.83,2024-03-12,Mercado
+google play,-2935.25,2024-10-09,Apps
+transferencia bancaria,-2669.14,2024-09-30,Transferencia
+loja de roupa,-2077.41,2024-11-13,Roupas
+lazer,-2411.9,2024-09-02,Lazer
+google play,-455.19,2024-02-25,Apps
+lanchonete,-310.78,2024-06-19,Alimentacao
+sapato,-2114.32,2024-07-28,Roupas
+faculdade,-836.46,2024-07-03,Educacao
+lavagem,-1834.25,2024-04-23,Veiculo
+assinatura app,-801.6,2025-01-29,Assinaturas
+condominio,-357.05,2025-01-02,Moradia
+remedio,-194.91,2024-09-17,Saude
+camiseta,-2390.09,2025-01-28,Roupas
+hortifruti,-1207.97,2024-05-04,Mercado
+hortifruti,-2564.44,2024-09-25,Mercado
+agua,-1050.17,2025-02-04,Moradia
+manutencao,-2776.09,2024-12-27,Veiculo
+freela,2254.19,2024-01-10,Receita
+parque,-575.41,2024-10-21,Lazer
+lavagem,-783.41,2024-11-06,Veiculo
+jantar,-1392.76,2024-05-19,Alimentacao
+feira,-1393.51,2024-04-21,Mercado
+supermercado,-162.05,2024-01-21,Alimentacao
+ifood,-213.16,2024-09-06,Delivery
+restaurante,-262.32,2024-07-31,Alimentacao
+sapato,-1928.44,2024-12-15,Roupas
+sapato,-1429.22,2024-03-22,Roupas
+hortifruti,-1641.07,2024-04-29,Mercado
+aplicativo pago,-740.47,2024-06-02,Apps
+internet,-1986.66,2024-07-09,Moradia
+loja de roupa,-2474.35,2024-04-16,Roupas
+camiseta,-2023.88,2024-11-17,Roupas
+bonus,2563.58,2024-01-16,Receita
+pix enviado,-2864.58,2024-01-29,Transferencia
+app store,-2227.57,2025-01-31,Apps
+lanchonete,-2433.73,2025-01-19,Alimentacao
+fast food,-371.65,2024-09-07,Alimentacao
+consulta,-820.49,2024-09-10,Saude
+taxi,-913.76,2024-03-15,Transporte
+camiseta,-2637.26,2024-04-06,Roupas
+cinema,-1705.45,2024-05-16,Lazer
+remedio,-2630.39,2024-12-17,Saude
+pix enviado,-1687.56,2024-01-26,Transferencia
+google play,-1968.8,2024-12-24,Apps
+bar,-1476.62,2024-08-14,Lazer
+curso,-144.13,2024-06-07,Educacao
+google play,-270.08,2025-01-08,Apps
+parque,-424.31,2024-08-14,Lazer
+manutencao,-32.58,2024-08-23,Veiculo
+compra mercado,-2218.4,2024-03-25,Mercado
+oleo,-2046.15,2024-05-10,Veiculo
+freela,2217.36,2024-07-16,Receita
+uber,-1339.16,2024-12-20,Transporte
+faculdade,-1682.0,2024-12-22,Educacao
+pix recebido,2555.39,2024-10-20,Receita
+freela,1017.93,2024-05-07,Receita
+lanchonete,-661.35,2025-01-06,Alimentacao
+almoço,-2060.84,2024-10-23,Alimentacao
+netflix,-2602.86,2025-02-04,Assinaturas
+salario,1580.61,2024-01-18,Receita
+freela,1580.64,2024-10-25,Receita
+condominio,-1684.17,2025-01-10,Moradia
+compra mercado,-1651.13,2024-08-28,Mercado
+escola,-2250.3,2024-12-17,Educacao
+material escolar,-1073.06,2024-02-07,Educacao
+show,-642.91,2024-08-18,Lazer
+ifood,-2541.47,2024-09-23,Delivery
+gasolina,-2704.93,2024-12-21,Transporte
+onibus,-2435.43,2024-07-31,Transporte
+ifood,-345.22,2025-01-25,Delivery
+carona,-2488.15,2024-12-20,Transporte
+sapato,-2867.57,2024-04-21,Roupas
+delivery comida,-2473.78,2024-05-09,Delivery
+camiseta,-1848.75,2024-05-07,Roupas
+sapato,-1158.03,2024-09-17,Roupas
+remedio,-1731.12,2024-05-05,Saude
+transferencia bancaria,-976.91,2024-12-31,Transferencia
+bonus,1870.13,2024-01-01,Receita
+escola,-611.74,2024-05-02,Educacao
+pix enviado,-2803.64,2024-07-20,Transferencia
+escola,-2872.46,2024-05-03,Educacao
+luz,-1306.94,2024-05-29,Moradia
+taxi,-2393.19,2024-07-18,Transporte
+luz,-1992.43,2024-09-28,Moradia
+assinatura app,-903.96,2024-02-26,Assinaturas
+faculdade,-1249.95,2024-12-22,Educacao
+assinatura app,-911.35,2024-10-11,Assinaturas
+google play,-205.21,2024-06-18,Apps
+carona,-609.47,2024-10-12,Transporte
+freela,1857.07,2024-10-17,Receita
+remedio,-1211.07,2024-08-28,Saude
+lazer,-2065.24,2024-12-22,Lazer
+bonus,2169.91,2024-04-24,Receita
+mercado,-2261.72,2024-06-05,Alimentacao
+metro,-161.95,2024-11-25,Transporte
+salario,2853.7,2024-01-22,Receita
+exame,-1373.39,2024-04-21,Saude
+parque,-1578.03,2025-01-25,Lazer
+hortifruti,-1232.4,2024-03-27,Mercado
+aplicativo pago,-1581.68,2024-07-30,Apps
+loja de roupa,-1061.38,2024-07-01,Roupas

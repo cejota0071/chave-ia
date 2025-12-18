@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Gasta Fácil</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f4f4f4; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .login-container { background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); width: 300px; }
+        h2 { text-align: center; }
+        form { display: flex; flex-direction: column; }
+        input { margin-bottom: 1rem; padding: 0.5rem; border: 1px solid #ccc; border-radius: 4px; }
+        button { padding: 0.5rem; background: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer; }
+        button:hover { background: #0056b3; }
+        .error { color: red; text-align: center; margin-bottom: 1rem; }
+        .register-link { text-align: center; margin-top: 1rem; }
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <h2>Login - Gasta Fácil</h2>
+        <div id="error-message" class="error" style="display: none;"></div>
+        <form id="login-form">
+            <input type="email" id="email" placeholder="Email" required>
+            <input type="password" id="password" placeholder="Senha" required>
+            <button type="submit">Entrar</button>
+        </form>
+        <div class="register-link">
+            <a href="#" id="register-link">Não tem conta? Registrar</a>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('login-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            const errorDiv = document.getElementById('error-message');
+
+            try {
+                const response = await fetch('http://localhost:8000/api/v1/auth/login', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ email, password })
+                });
+
+                if (response.ok) {
+                    const data = await response.json();
+                    sessionStorage.setItem('access_token', data.access_token);
+                    window.location.href = 'app/index.html';
+                } else {
+                    const error = await response.json();
+                    errorDiv.textContent = error.detail || 'Erro no login';
+                    errorDiv.style.display = 'block';
+                }
+            } catch (error) {
+                errorDiv.textContent = 'Erro de conexão';
+                errorDiv.style.display = 'block';
+            }
+        });
+
+        document.getElementById('register-link').addEventListener('click', () => {
+            // For simplicity, use prompt for registration
+            const email = prompt('Email:');
+            const password = prompt('Senha:');
+            const name = prompt('Nome:');
+            if (email && password && name) {
+                fetch('http://localhost:8000/api/v1/auth/register', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ email, password, name })
+                }).then(res => {
+                    if (res.ok) {
+                        alert('Registrado com sucesso! Faça login.');
+                    } else {
+                        alert('Erro no registro');
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>

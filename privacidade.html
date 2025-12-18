@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Política de Privacidade — Gasta Fácil</title>
+  <meta name="description" content="Como o Gasta Fácil (CHAVES I.A) trata dados pessoais: leads, dados locais, anúncios, retenção e direitos." />
+  <meta name="theme-color" content="#0ea5a4" />
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" />
+  <style>
+    :root{
+      --ink:#0b1324; --muted:#475569; --bg:#f6faf8; --card:#ffffff; --line:#e2e8f0;
+      --brand:#0ea5a4; --brand-2:#10b981; --accent:#ef4444; --warn:#ca8a04; --ok:#10b981; --info:#0ea5a4;
+    }
+    html[data-theme="dark"]{
+      --ink:#e5e7eb; --muted:#9aa4b2; --bg:#0b1324; --card:#0f1a33; --line:#1f2b44;
+      --brand:#0ea5a4; --brand-2:#10b981; --accent:#ef4444; --warn:#f59e0b; --ok:#10b981; --info:#22d3ee;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial;background:var(--bg);color:var(--ink)}
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+
+    header{position:sticky;top:0;background:var(--card);border-bottom:1px solid var(--line);z-index:20}
+    .nav{display:flex;justify-content:space-between;align-items:center;height:64px}
+    .brand{display:flex;gap:10px;align-items:center}
+    .logo{width:36px;height:36px;border-radius:10px;border:2px solid var(--brand-2);display:grid;place-items:center}
+    .badge{font-size:12px;color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-2));padding:2px 8px;border-radius:999px;border:1px solid rgba(255,255,255,.25)}
+    .switch{display:flex;align-items:center;gap:8px}
+    .switch input{appearance:none;width:44px;height:24px;border-radius:999px;background:#cbd5e1;position:relative;border:1px solid var(--line);cursor:pointer}
+    .switch input:checked{background:#065f46}
+    .switch input::after{content:'';position:absolute;top:2px;left:2px;width:18px;height:18px;border-radius:50%;background:#fff;transition:.2s}
+    .switch input:checked::after{transform:translateX(20px)}
+
+    main{padding:18px 0}
+    .grid{display:grid;grid-template-columns:260px 1fr;gap:16px}
+    @media(max-width:940px){.grid{grid-template-columns:1fr}}
+
+    .toc{position:sticky;top:84px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;height:max-content}
+    .toc h3{margin:0 0 8px 0;font-size:14px;color:var(--muted)}
+    .toc a{display:block;padding:8px 10px;border-radius:8px;color:var(--muted);font-weight:600}
+    .toc a.active,.toc a:hover{background:rgba(2,6,23,.05);color:var(--ink)}
+
+    .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+    h1{font-size:28px;margin:4px 0 6px}
+    .meta{display:flex;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:13px}
+    section{scroll-margin-top:90px;margin-top:12px}
+    h2{font-size:18px;margin:0 0 8px}
+    p,li{color:var(--muted);line-height:1.65}
+
+    .callout{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-left:4px solid var(--info);background:rgba(14,165,164,.08);padding:10px;border-radius:10px}
+    .pill{display:inline-flex;align-items:center;gap:6px;padding:4px 8px;border-radius:999px;border:1px solid var(--line);font-size:12px}
+
+    .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    @media(max-width:720px){.grid2{grid-template-columns:1fr}}
+    footer{border-top:1px solid var(--line);margin-top:28px}
+    .foot{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:18px 0;color:var(--muted);font-size:13px}
+    .toplink{position:fixed;right:16px;bottom:16px;background:var(--brand);color:#fff;border-radius:999px;padding:10px 12px;font-weight:700;border:1px solid rgba(255,255,255,.2);display:none}
+    .toplink.show{display:inline-flex}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">💸</div>
+      <div>
+        <div style="display:flex;align-items:center;gap:8px">
+          <strong>Gasta Fácil</strong>
+          <span class="badge">CHAVES I.A</span>
+        </div>
+        <div class="pill">Política de Privacidade</div>
+      </div>
+    </div>
+    <label class="switch" title="Tema claro/escuro">
+      <span style="font-size:12px;color:var(--muted)">Tema</span>
+      <input id="themeToggle" type="checkbox" />
+    </label>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="grid">
+    <aside class="toc" id="toc">
+      <h3>Conteúdo</h3>
+      <a href="#controlador">1. Controlador</a>
+      <a href="#dados">2. Dados tratados</a>
+      <a href="#base">3. Base legal & finalidade</a>
+      <a href="#retencao">4. Retenção</a>
+      <a href="#compart">5. Compartilhamento</a>
+      <a href="#direitos">6. Seus direitos</a>
+      <a href="#seguranca">7. Segurança</a>
+      <a href="#menores">8. Crianças e adolescentes</a>
+      <a href="#mudancas">9. Alterações</a>
+      <a href="#contato">10. Contato</a>
+    </aside>
+
+    <article class="card">
+      <h1>Política de Privacidade</h1>
+      <div class="meta">
+        <span>Última atualização: <strong>13/10/2025</strong></span>
+        <span>Produto: <strong>Gasta Fácil — CHAVES I.A™</strong></span>
+      </div>
+
+      <div class="callout" style="margin-top:12px">
+        <div>🔒</div>
+        <div>Resumo: dados financeiros digitados no app ficam no seu dispositivo (localStorage). Leads enviados pelo site vão para nosso e-mail operacional para contato e onboarding.</div>
+      </div>
+
+      <section id="controlador">
+        <h2>1) Controlador</h2>
+        <p><strong>CHAVES I.A™</strong><br>E-mail: <a href="mailto:contato@gastafacil.com">contato@gastafacil.com</a></p>
+      </section>
+
+      <section id="dados">
+        <h2>2) Dados tratados</h2>
+        <div class="grid2">
+          <div>
+            <p><strong>Leads do site</strong></p>
+            <ul>
+              <li>Nome, e-mail e WhatsApp enviados via formulários.</li>
+              <li>Finalidade: contato, onboarding, comunicação de novidades.</li>
+            </ul>
+          </div>
+          <div>
+            <p><strong>Dados do app (locais)</strong></p>
+            <ul>
+              <li>Gastos, categorias, metas e recorrências salvos <em>localmente</em> no navegador.</li>
+              <li>Não recebemos esses dados em nossos servidores por padrão.</li>
+            </ul>
+          </div>
+        </div>
+        <p><strong>Cookies e anúncios</strong>: podemos exibir anúncios que utilizam cookies para medição e personalização básica.</p>
+      </section>
+
+      <section id="base">
+        <h2>3) Base legal & finalidade</h2>
+        <ul>
+          <li><strong>Consentimento</strong> para contato com leads.</li>
+          <li><strong>Legítimo interesse</strong> para segurança e melhoria do serviço.</li>
+          <li><strong>Execução de contrato</strong> para entregar funcionalidades solicitadas.</li>
+        </ul>
+      </section>
+
+      <section id="retencao">
+        <h2>4) Retenção</h2>
+        <p>Leads: mantidos enquanto durar o relacionamento ou até revogação. Dados locais do app: permanecem no dispositivo até você limpar o navegador ou apagar manualmente.</p>
+      </section>
+
+      <section id="compart">
+        <h2>5) Compartilhamento</h2>
+        <p>Podemos usar provedores de e-mail, hospedagem e redes de anúncios. Parceiros não recebem seus dados financeiros pessoais digitados no app.</p>
+      </section>
+
+      <section id="direitos">
+        <h2>6) Seus direitos</h2>
+        <ul>
+          <li>Acessar, corrigir ou excluir seus dados de lead (solicitando por e-mail).</li>
+          <li>Revogar consentimento para comunicações.</li>
+          <li>Limpar dados locais do app no próprio navegador.</li>
+        </ul>
+      </section>
+
+      <section id="seguranca">
+        <h2>7) Segurança</h2>
+        <p>Adotamos medidas técnicas e organizacionais compatíveis com a natureza do serviço. Nenhum sistema é infalível. Recomendamos senhas fortes e não compartilhar acessos.</p>
+      </section>
+
+      <section id="menores">
+        <h2>8) Crianças e adolescentes</h2>
+        <p>Não direcionado a menores de 16 anos sem supervisão. Identificando dados coletados sem base adequada, removeremos.</p>
+      </section>
+
+      <section id="mudancas">
+        <h2>9) Alterações</h2>
+        <p>Esta Política pode ser atualizada. Mudanças relevantes serão destacadas nesta página.</p>
+      </section>
+
+      <section id="contato">
+        <h2>10) Contato</h2>
+        <p>DPO/Privacidade: <a href="mailto:contato@gastafacil.com">contato@gastafacil.com</a></p>
+      </section>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>Gasta Fácil • um produto <strong>CHAVES I.A</strong></div>
+    <div style="display:flex;gap:14px;flex-wrap:wrap">
+      <a href="/termos.html">Termos</a>
+      <a href="/">Início</a>
+    </div>
+  </div>
+</footer>
+
+<a href="#top" class="toplink" id="toplink">↑ Topo</a>
+
+<script>
+  // tema
+  const key='GF_THEME', apply=t=>{document.documentElement.setAttribute('data-theme',t);localStorage.setItem(key,t)};
+  const saved=localStorage.getItem(key)||'light'; apply(saved);
+  const t=document.getElementById('themeToggle'); if(t){t.checked=(saved==='dark'); t.addEventListener('change',e=>apply(e.target.checked?'dark':'light'));}
+
+  // rolagem + scrollspy
+  document.querySelectorAll('.toc a, a[href^="#"]').forEach(a=>{
+    a.addEventListener('click',e=>{
+      const id=a.getAttribute('href'); if(id && id.startsWith('#') && id.length>1){
+        e.preventDefault(); document.querySelector(id)?.scrollIntoView({behavior:'smooth',block:'start'});
+      }
+    })
+  });
+
+  const tocLinks=[...document.querySelectorAll('.toc a')];
+  const sections=tocLinks.map(l=>document.querySelector(l.getAttribute('href'))).filter(Boolean);
+  const spy=()=>{ const y=window.scrollY+120; let active=null;
+    sections.forEach(s=>{ if(s.offsetTop<=y) active=s.id; });
+    tocLinks.forEach(l=>l.classList.toggle('active', l.getAttribute('href')==='#'+active));
+  };
+  window.addEventListener('scroll',()=>{spy(); document.getElementById('toplink').classList.toggle('show', window.scrollY>300);});
+  spy();
+</script>
+<!-- Índice flutuante -->
+<button id="tocToggle" class="toc-toggle" aria-expanded="false" aria-controls="tocPanel">☰ Índice</button>
+<nav id="tocPanel" class="toc-panel" aria-hidden="true">
+  <div class="toc-head">
+    <strong>Índice</strong>
+    <button id="tocClose" class="toc-close" aria-label="Fechar índice">✕</button>
+  </div>
+  <ul id="tocList"></ul>
+</nav>
+
+<!-- Voltar ao topo -->
+<button id="backTop" class="back-top" aria-label="Voltar ao topo">▲</button>
+
+</body>
+</html>

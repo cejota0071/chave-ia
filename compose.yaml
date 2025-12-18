@@ -1,0 +1,6 @@
+services:
+  chaveia:
+    image: chaveia
+    build:
+      context: .
+      dockerfile: ./Dockerfile
