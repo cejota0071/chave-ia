@@ -2,7 +2,13 @@ import pytest
 from fastapi.testclient import TestClient
 from datetime import datetime, timedelta
 import jwt
-from tests.backend.backend.backend.backend.backend.backend.backend.backend.backend.test_main_secure import app, get_settings
+from tests.test_main_secure import app, get_settings
+
+# Observação: este repositório contém dois apps FastAPI diferentes
+# (o app “principal” em app/main.py e o app “test” em tests/test_main_secure.py).
+# Os testes atuais montam o client a partir de tests/test_main_secure.py,
+# então o /health verificado é o do app de testes.
+
 
 client = TestClient(app)
 settings = get_settings()

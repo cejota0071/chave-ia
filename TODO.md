@@ -1,20 +1,9 @@
-# Refactoring Project Structure - Etapa 1: Só Arquitetura
+# TODO - Conectar front ao engine (Opção A)
 
-## Completed Tasks
-- [x] Create app/db/base.py with Base = declarative_base()
-- [x] Update app/db/session.py to import Base from app.db.base and remove Base definition
-- [x] Change all 'from backend.engine.app.' imports to 'from app.' in:
-  - [x] app/main.py
-  - [x] app/core/security.py
-  - [x] app/models/user.py
-  - [x] app/models/budget.py
-  - [x] app/api/v1/endpoints/auth.py
-  - [x] app/api/v1/endpoints/budget.py
-  - [x] app/api/v1/endpoints/ml.py
-  - [x] app/services/ml_service.py
+- [ ] Atualizar `chave-ia/app/core/config.py` com settings de ENGINE_BASE_URL, ENGINE_API_KEY e flag USE_ENGINE_HTTP.
+- [ ] Atualizar `chave-ia/app/services/ml_service.py` para: se USE_ENGINE_HTTP=true, chamar a engine via HTTP (predict/feedback) e devolver `MLPredictionResponse`.
+- [ ] Garantir que `ml_service` não dependa do modelo local quando proxy estiver ativo (mas manter fallback se a engine falhar).
+- [ ] Rodar `pytest` para validar que endpoints atuais continuam funcionando.
+- [ ] Testar manualmente: com frontend chamando backend, a engine deve receber as requisições.
 
-## Followup Steps
-- [ ] Run the FastAPI app to verify imports work (uvicorn app.main:app --reload)
-- [ ] Remove any unused backend/ directories if present
-- [ ] Update imports in test files and engine/ if needed
-- [ ] Test the /health endpoint to ensure the app starts without errors
+

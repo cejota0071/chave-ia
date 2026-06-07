@@ -16,10 +16,10 @@ from app.models.user import User
 router = APIRouter()
 security = HTTPBearer()
 
-# In-memory user storage (replace with DB later)
-users_db = {}
-
-def get_current_user(credentials: HTTPAuthorizationCredentials = Depends(security)):
+def get_current_user(
+    credentials: HTTPAuthorizationCredentials = Depends(security),
+    db: Session = Depends(get_db)
+):
     """Get current authenticated user"""
     credentials_exception = HTTPException(
         status_code=status.HTTP_401_UNAUTHORIZED,
@@ -36,25 +36,29 @@ def get_current_user(credentials: HTTPAuthorizationCredentials = Depends(securit
         token_data = TokenData(email=email)
     except Exception:
         raise credentials_exception
-    
-    user = users_db.get(token_data.email)
+
+    user = db.query(User).filter(User.email == token_data.email).first()
     if user is None:
         raise credentials_exception
     return user
 
 @router.post("/register", response_model=Token)
-def register(user: UserCreate):
+def register(user: UserCreate, db: Session = Depends(get_db)):
     """Register a new user"""
-    if user.email in users_db:
+    db_user = db.query(User).filter(User.email == user.email).first()
+    if db_user:
         raise HTTPException(status_code=400, detail="Email already registered")
-    
+
     hashed_password = get_password_hash(user.password)
-    users_db[user.email] = User(
+    db_user = User(
         email=user.email,
         full_name=user.full_name,
         hashed_password=hashed_password
     )
-    
+    db.add(db_user)
+    db.commit()
+    db.refresh(db_user)
+
     access_token_expires = timedelta(minutes=30)
     access_token = create_access_token(
         data={"sub": user.email}, expires_delta=access_token_expires
@@ -62,9 +66,9 @@ def register(user: UserCreate):
     return {"access_token": access_token, "token_type": "bearer"}
 
 @router.post("/login", response_model=Token)
-def login(user: UserLogin):
+def login(user: UserLogin, db: Session = Depends(get_db)):
     """Login user"""
-    db_user = users_db.get(user.email)
+    db_user = db.query(User).filter(User.email == user.email).first()
     if not db_user:
         raise HTTPException(
             status_code=status.HTTP_401_UNAUTHORIZED,
@@ -77,7 +81,7 @@ def login(user: UserLogin):
             detail="Incorrect email or password",
             headers={"WWW-Authenticate": "Bearer"},
         )
-    
+
     access_token_expires = timedelta(minutes=30)
     access_token = create_access_token(
         data={"sub": user.email}, expires_delta=access_token_expires

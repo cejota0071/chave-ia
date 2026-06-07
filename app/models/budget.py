@@ -1,7 +1,7 @@
 """
 Budget model
 """
-from datetime import date
+from datetime import date, datetime
 from sqlalchemy import Column, Integer, String, Float, Date, Boolean, ForeignKey, DateTime
 from sqlalchemy.orm import relationship
 

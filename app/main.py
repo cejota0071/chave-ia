@@ -12,6 +12,8 @@ import os
 
 from app.api.v1.endpoints import auth, budget, ml
 from app.core.config import settings
+from app.db.base import Base
+from app.db.session import engine
 
 # Load environment variables
 load_dotenv()
@@ -45,6 +47,15 @@ app.include_router(auth.router, prefix="/api/v1/auth", tags=["auth"])
 app.include_router(budget.router, prefix="/api/v1/budget", tags=["budget"])
 app.include_router(ml.router, prefix="/api/v1/ml", tags=["ml"])
 
+@app.on_event("startup")
+def startup_event():
+    """Initialize database on startup"""
+    from app.db.base import Base
+    from app.db.session import engine
+    Base.metadata.create_all(bind=engine)
+
 @app.get("/health")
 def health():
-    return {"status": "ok", "version": "1.0.0"}
+    return {"status": "healthy", "version": "1.0.0", "timestamp": __import__("datetime").datetime.utcnow().isoformat()}
+
+

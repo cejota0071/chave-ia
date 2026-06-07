@@ -55,9 +55,9 @@
         <button id="btnTheme" class="ml-1 px-3 py-2 rounded-lg border border-line-light dark:border-line-dark">Tema</button>
       </nav>
 
-      <a href="login.html" class="md:ml-3 inline-flex items-center gap-2 px-4 py-2 rounded-xl font-semibold text-white bg-brand hover:brightness-95 shadow-soft">
+      <button id="btnLeadOpen" class="md:ml-3 inline-flex items-center gap-2 px-4 py-2 rounded-xl font-semibold text-white bg-brand hover:brightness-95 shadow-soft">
         Usar grátis
-      </a>
+      </button>
     </div>
   </header>
 
@@ -72,7 +72,7 @@
           <h1 class="text-3xl md:text-4xl font-bold leading-tight">O controle financeiro, do seu jeito.</h1>
           <p class="mt-3 text-slate-600 dark:text-muted-dark">Aprenda, planeje e conquiste sua liberdade financeira com uma ferramenta simples, visual e gratuita.</p>
           <div class="flex flex-wrap gap-3 mt-5">
-            <a href="login.html" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl font-semibold text-white bg-brand hover:brightness-95 shadow-soft">Começar agora</a>
+            <button id="btnLeadOpen2" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl font-semibold text-white bg-brand hover:brightness-95 shadow-soft">Começar agora</button>
             <a href="#como" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl font-semibold border border-line-light dark:border-line-dark">Ver como funciona</a>
           </div>
           <div class="flex flex-wrap gap-2 mt-4">
@@ -98,7 +98,7 @@
             </div>
           </div>
           <div class="mt-4 flex items-center justify-between">
-            <a id="linkApp" href="app/" class="text-sm font-semibold text-brand hover:underline">Acessar ferramenta</a>
+            <a id="linkApp" href="app/app_v1_7_1.html" class="text-sm font-semibold text-brand hover:underline">Acessar ferramenta</a>
             <button id="btnAnniaOpen" class="text-sm font-semibold px-3 py-1.5 rounded-lg border border-line-light dark:border-line-dark">Falar com a Annia</button>
           </div>
         </div>
@@ -213,11 +213,11 @@
           <summary class="font-semibold cursor-pointer">O Gasta Fácil é gratuito?</summary>
           <p class="mt-2 text-slate-600 dark:text-muted-dark">Sim. Mantemos o projeto com AdSense e a Vitrine Local.</p>
         </details>
-        <details class="rounded-xl border border-dashed border-line-light dark:border-line-dark p-4">
+        <details class="rounded-xl border border-line-light dark:border-line-dark p-4">
           <summary class="font-semibold cursor-pointer">Como funciona a reserva de % e os gastos fixos?</summary>
           <p class="mt-2 text-slate-600 dark:text-muted-dark">Você define quanto reservar e marca os fixos; o app calcula e replica mensalmente.</p>
         </details>
-        <details class="rounded-xl border border-dashed border-line-light dark:border-line-dark p-4">
+        <details class="rounded-xl border border-line-light dark:border-line-dark p-4">
           <summary class="font-semibold cursor-pointer">Posso anunciar meu negócio?</summary>
           <p class="mt-2 text-slate-600 dark:text-muted-dark">Sim. A Irene coordena a vitrine local. Em breve liberaremos formulário e mídia kit.</p>
         </details>
@@ -230,8 +230,8 @@
     <div class="max-w-6xl mx-auto px-4 h-16 flex flex-col md:flex-row items-center justify-between gap-2 text-sm text-slate-600 dark:text-muted-dark">
       <div>Gasta Fácil™ • um produto <strong>CHAVES I.A™</strong></div>
       <nav class="flex items-center gap-4">
-        <a href="termos.html" class="hover:underline">Termos</a>
-        <a href="privacidade.html" class="hover:underline">Privacidade</a>
+        <a href="/termos.html" class="hover:underline">Termos</a>
+        <a href="/privacidade.html" class="hover:underline">Privacidade</a>
         <a href="mailto:contato@gastafacil.com.br" class="hover:underline">Contato</a>
       </nav>
     </div>
@@ -305,7 +305,7 @@
     });
 
     // ===== Links úteis (ajuste quando publicar)
-    document.getElementById('linkApp')?.setAttribute('href','app/'); // ou URL final do app
+    document.getElementById('linkApp')?.setAttribute('href','app/app_v1_7_1.html'); // ou URL final do app
 
     // ===== Modal helpers
     const leadModal = document.getElementById('leadModal');
